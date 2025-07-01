@@ -48,7 +48,7 @@
 
 ### 四、子帐号状态管理
 
-<figure><img src="../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (10) (1).png" alt=""><figcaption></figcaption></figure>
 
 #### （一）启用/停用子帐号
 
@@ -64,6 +64,6 @@
 
 * 子帐号登录，在用户详情界面，用户名右侧会标识子帐号 icon 和文案。
 
-<figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (11) (1).png" alt=""><figcaption></figcaption></figure>
 
 &#x20;       希望本手册能帮助您顺利使用Trustformer KYT的“子账号”功能。如有任何疑问或建议，请随时联系我们的客服人员。让我们一起为打造一个更准确、更可靠的Trustformer KYT而努力！

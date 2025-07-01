@@ -56,9 +56,9 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 （2）在Trustformer Insight，提供Trustformer KYT算法进行风险建模分析的主要信息，包括TCR信用分值、风险类型、风险标签、风险构成要素和风险来源，而且提供风险钱包地址的截止目前活动状态和宏观行为活动分析
 
-<figure><img src=".gitbook/assets/screenshot-20241121-111137 (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 
-以上图示例，insight模块主要包含了地址活跃的主链、地址标签、实体信息、余额、最后活跃时间、最后活动了交易行为事件信息、钱包地址的年龄等
+以上图示例，insight模块主要包含了地址活跃的主链、地址标签、实体信息、余额、最后活跃时间、最后活动了交易行为事件信息等
 
 （3）做钱包地址的风险调查，重点是看Trustformer TCR score和评分要素，风险来源。TCR评分低于200可以判断该钱包地址风险很大
 
@@ -77,9 +77,9 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 **1.2.2 信用风险评分较高的地址详情页**
 
-如图示例，主要包含主链公网信息、地址的实体标签、Trustformer TCR Score，Trustformer insight。基于历史交易行为和交易图谱关系，Trustformer KYT判断该地址信用评分较高，暂无相关风险。
+<figure><img src=".gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (25).png" alt=""><figcaption></figcaption></figure>
+如图示例，主要包含主链公网信息、地址的实体标签、Trustformer TCR Score，Trustformer insight。基于历史交易行为和交易图谱关系，Trustformer KYT判断该地址信用评分较高，暂无相关风险。
 
 ### 2 交易风险调查详情页 <a href="#id-2-jiao-yi-feng-xian-diao-cha-xiang-qing-ye" id="id-2-jiao-yi-feng-xian-diao-cha-xiang-qing-ye"></a>
 
@@ -89,11 +89,11 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 显示了**交易的要素，主网公链、标签、**&#x4EA4;易的Trustformer TCR评分、风险类型、风险标签、风险来源、风险因素、风险传递关系
 
-<figure><img src=".gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/screenshot-20250701-162643 (2).png" alt=""><figcaption></figcaption></figure>
 
 #### **2.2 无风险威胁的交易详情页**
 
-<figure><img src=".gitbook/assets/image (26).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
 以上图为例，页面包含主要交易发生的主网公链，重要的交易地址、行为相关和实体相关的标签，Trustformer score评分，风险威胁扫描结论，交易行为的概要。
 
@@ -103,11 +103,11 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 合约详情页，包含**合约要素和智能合约运行的主网公链、合约详情要素、行为要素，还包含**合约的Trustformer TCR评分、风险类型、风险标签、风险来源、风险节点
 
-<figure><img src=".gitbook/assets/image (29).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
 
 #### **3.2 合约地址未检测出风险的详情页**
 
-<figure><img src=".gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
 
 以上图示例，页面包含了智能合约运行主链公网信息，合约的实体标签，合约标识，Trustformer TCR评分，通过历史交易行为信息、合约交易的图谱关系判断的，Trustformer KYT模型判断合约信用良好，通过风险威胁扫描，未发现该合约相关的历史交易和相关地址有直接或者间接风险
 

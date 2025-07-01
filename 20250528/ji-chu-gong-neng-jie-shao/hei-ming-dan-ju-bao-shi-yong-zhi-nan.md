@@ -11,7 +11,7 @@
 1. **位置说明**：打开Trustformer KYT，在页面顶部导航栏处，您将看到新增的“黑名单举报”按钮。
 2. **操作步骤**：点击该“黑名单举报”按钮，系统将弹出举报表单窗口，您可按照后续指引填写举报信息。
 
-<figure><img src="../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 #### （二）KYT官网举报入口
 
@@ -19,13 +19,13 @@
 
 2. **操作步骤**：点击该“黑名单举报”按钮，同样会弹出举报表单窗口，您可进行举报信息填写。
 
-<figure><img src="../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 三、举报表单填写
 
 点击举报入口后，将弹出举报表单窗口，您需要填写以下信息：
 
-<figure><img src="../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (9) (1).png" alt=""><figcaption></figcaption></figure>
 
 #### （一）举报地址
 

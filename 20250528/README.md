@@ -25,19 +25,23 @@
 
 #### 3.2.1 搜索框
 
-<figure><img src=".gitbook/assets/screenshot-20241121-111137 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/screenshot-20250701-162643.png" alt=""><figcaption></figcaption></figure>
 
 a. 搜索框。便捷用户更改被检测对象。
 
 #### 3.2.2 多链信息展示和切换
 
-<figure><img src=".gitbook/assets/screenshot-20241121-111137 (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/screenshot-20250701-162950 (2).png" alt=""><figcaption></figcaption></figure>
 
 a.多链信息展示切换。点击链名称，可切换至对应链的风险筛查结果。
 
 #### 3.2.3 基础信息展示
 
-<figure><img src=".gitbook/assets/screenshot-20241121-111137 (8).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/screenshot-20250701-162643 (1).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src=".gitbook/assets/screenshot-20250701-162950 (3).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src=".gitbook/assets/screenshot-20250701-164026.png" alt=""><figcaption></figcaption></figure>
 
 a.展示被检测对象类型。分为：地址、合约、交易。
 
@@ -45,7 +49,9 @@ b.展示被检测对象的详细哈希值。
 
 c.展示被检测对象标签，点击【More>】可查看全部标签。标签包含：实体别名、实体类型、行为标签、关系标签等。
 
-d.展示被检测对象地址的余额。
+d.展示被检测交易的发送方、接收方、交易主链币数量和交易时间。
+
+。
 
 <figure><img src=".gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
 

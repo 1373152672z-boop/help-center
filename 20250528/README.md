@@ -15,7 +15,7 @@
 
 ### **3.1 Default Page**
 
-<figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 **Page Structure**
 
@@ -32,7 +32,7 @@
 
 #### **3.2.1 Search & Chain Switching Area**
 
-<figure><img src=".gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 **a. Search Box**:
 
@@ -44,7 +44,7 @@
 
 #### **3.2.2 Basic Information Section**
 
-<figure><img src=".gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (2) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 Displays different fields based on the type of object (Address / Contract / Transaction):
 
@@ -75,15 +75,15 @@ Displays different fields based on the type of object (Address / Contract / Tran
 * Associated tokens
 * Total number of contract transactions
 
-<figure><img src=".gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (4) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 **g. Bitcoin-Specific Support**:
 
-* If multiple input/output addresses exist, click **\[**![](<.gitbook/assets/image (5).png>)**]** to view full address details
+* If multiple input/output addresses exist, click **\[**![](<.gitbook/assets/image (5) (1).png>)**]** to view full address details
 
 #### **3.2.3 Detailed Information Modules**
 
-<figure><img src=".gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 Consists of three submodules: **Trustformer Insight**, **Graph Analysis**, and **Transaction Details**
 

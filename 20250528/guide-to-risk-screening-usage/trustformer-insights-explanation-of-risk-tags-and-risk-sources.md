@@ -25,19 +25,19 @@ Risk nodes (hierarchy levels) refer to the hierarchical relationship between the
 
 * U.S. government-published sanctions lists (e.g., the SDN list) and regulatory policies referenced from SEC and CFTC. _(The image below illustrates a query result related to U.S. sanctions risk addresses.)_
 
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
 
 * Activities involving hacking, theft, gambling, pornography, illegal trading, darknet transactions, coin mixing, and child exploitation. _(The image below illustrates a query result for theft-related risk addresses.)_
 
-<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 * Risks involving fraudulent financial activities, contract audits, gambling, and scams. _(The image below illustrates a query result for scam-related risk addresses.)_
 
-<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 * Transactions with wallets sanctioned by community-governed public chains or contracts. _(The image below illustrates a query result for risk addresses from TRON’s official community-publicized blacklist.)_
 
-<figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **2.3 Additional information provided by risk tags includes:**
 

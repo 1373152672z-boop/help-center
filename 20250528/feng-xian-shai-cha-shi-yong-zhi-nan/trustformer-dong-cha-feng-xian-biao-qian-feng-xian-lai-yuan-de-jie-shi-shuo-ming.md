@@ -28,7 +28,7 @@ Trustformer系统的风险类型共43种，包括美国政府披露的制裁名�
 
 （3）涉嫌虚假金融活动、合约审计、赌博、诈骗等风险资金（下面图片为诈骗相关的风险地址查询）
 
-<figure><img src="../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
 
 \--与社区治理被公链、合约制裁的钱包地址发生的交易（下面图片为TRON官方浏览器社区公链公布的风险地址查询）
 

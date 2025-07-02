@@ -1,133 +1,189 @@
 # Guide to Risk Screening Usage
 
-## 1、URL
+## 1. Website
 
 [https://kyt.trustformer.info/#/search](https://kyt.trustformer.info/#/search)
 
-## 2、Usage Scenarios
+## 2. Use Cases
 
-* Detect whether the receiving or sending addresses on the blockchain pose any risks.
-* Assess risks associated with blockchain transactions and participants.
+* Conduct risk identification and security assessment for transactions or addresses (including regular and contract addresses);
+* Determine whether an address or transaction is associated with known risk entities or blacklisted accounts;
+* Quickly screen suspicious addresses or transactions for potential involvement in fraud, money laundering, scams, sanctions, or other high-risk activities;
+* Support compliance operations such as Customer Due Diligence (CDD), Know Your Customer (KYC), and Anti-Money Laundering (AML).
 
-## 3、Feature Description
+## 3. Feature Overview
 
-### 3.1 Default Page
+### **3.1 Default Page**
 
-<figure><img src=".gitbook/assets/image (87).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 
-1\. Product name and its position in the left navigation bar.
+**Page Structure**
 
-2\. **Search Bar**: Enter the target object to be screened into the search bar, and click the \[Screening] button on the right to initiate intelligent risk screening. Currently, the tool supports screening risks associated with regular addresses, contract addresses, and transactions.
+* **Module Entry**:\
+  Click **\[Risk Screening]** on the homepage or in the left-hand navigation bar to enter the risk screening module.
+* **Search Box Functionality**:\
+  Input an address, contract, or transaction hash, then click **\[Screening]** to initiate risk analysis.\
+  Intelligent risk screening is currently supported for regular addresses, contract addresses, and transactions.
+* **Supported Chains Display**:\
+  Lists supported major public blockchains and their data parsing statuses, including Ethereum, Bitcoin, BNB Chain, Tron, etc.\
+  The number of supported chains and parsing coverage is dynamically updated.
 
-3\. Displays the currently supported blockchains for risk screening and the parsed on-chain data.
+### **3.2 Risk Screening Results Page**
 
-### 3.2 Risk Screening Results Page
+#### **3.2.1 Search & Chain Switching Area**
 
-#### 3.2.1 Search Bar
+<figure><img src=".gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/screenshot-20241121-111137 (3).png" alt=""><figcaption></figcaption></figure>
+**a. Search Box**:
 
-a. **Search Bar**: Allows users to conveniently modify the object being screened.
+* Allows users to quickly modify the object under analysis without returning to the homepage.
 
-#### 3.2.2 Multi-Chain Information Display and Switching
+**b. Multi-Chain Switching**:
 
-<figure><img src=".gitbook/assets/screenshot-20241121-111137 (4).png" alt=""><figcaption></figcaption></figure>
+* Cross-chain screening is supported. Click the desired chain name to view results specific to that blockchain.
 
-a.**Multi-Chain Information Switching**: Click on a blockchain name to switch to the risk screening results for that chain.
+#### **3.2.2 Basic Information Section**
 
-#### 3.2.3 Basic Information Display
+<figure><img src=".gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/screenshot-20241121-111137 (8).png" alt=""><figcaption></figcaption></figure>
+Displays different fields based on the type of object (Address / Contract / Transaction):
 
-a. Displays the type of object being screened, categorized into: Address, Contract, or Transaction.&#x20;
+**a. Object Type Recognition**: Address / Contract / Transaction
 
-b. Shows the detailed hash value of the object being screened.&#x20;
+**b. Hash Display**: Shows full address or transaction hash
 
-c. Displays the tags associated with the object. Click \[More>] to view all tags. Tags may include: Entity Alias, Entity Type, Behavioral Tags, and Relationship Tags.&#x20;
+**c. Label Information**:
 
-d. Displays the balance of the address being screened.
+* Entity aliases and types (e.g., Exchange, DEX, Hacker Address)
+* Behavioral tags (e.g., High-Frequency Trading, Mixing)
+* Relationship tags (e.g., linked to specific organizations or entities)
+* Click **\[More >]** to view all labels
 
-<figure><img src=".gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
+**d. Transaction Details** (for transaction objects):
 
-e. If the object is a transaction, displays the sender and receiver information, transaction amount, and timestamp.
+* Sender and recipient addresses
+* Native token amount and transaction time
 
-&#x20;   1.**Sender Information**: If there are multiple senders, a \[![](<.gitbook/assets/screenshot-20240726-111503 (6).png>)] button appears. Click to view all senders.
+**e. Address Asset Overview** (for address objects):
 
-&#x20;   2.**Receiver Information**: If there are multiple receivers, a \[![](<.gitbook/assets/image (89).png>)] button appears. Click to view all receivers.
+* Current balance (including native tokens and stablecoins)
+* Historical transaction count, first transaction time, latest transaction time
 
-#### 3.2.4 Detailed Information
+**f. Contract Information** (for contract objects):
 
-<figure><img src=".gitbook/assets/screenshot-20241121-111137.png" alt=""><figcaption></figcaption></figure>
+* Creator address and corresponding transaction hash
+* Associated tokens
+* Total number of contract transactions
 
-a.oggle detailed information display. Click the text to switch and view the details of the corresponding category.
+<figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
-3.2.4.1 Trustformer Insights
+**g. Bitcoin-Specific Support**:
 
-Risk Detected
+* If multiple input/output addresses exist, click **\[**![](<.gitbook/assets/image (5).png>)**]** to view full address details.
 
-<figure><img src=".gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
+#### **3.2.3 Detailed Information Modules**
 
-a. TCR score of the object being screened. The risk levels and their corresponding score ranges are as follows:
+<figure><img src=".gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
 
-* Good Credit: 600 < Trustformer TCR Score ≤ 1000
-* Low Risk: 500 < Trustformer TCR Score ≤ 600
-* Medium Risk: 400 < Trustformer TCR Score ≤ 500
-* High Risk: 200 < Trustformer TCR Score ≤ 400
-* Severe Risk: 0 < Trustformer TCR Score ≤ 200
+Consists of three submodules: **Trustformer Insight**, **Graph Analysis**, and **Transaction Details**.
 
-b. **Risk Tags Display Area**: Click \[More>] to view all risk tags. Risk tags include: Risk Level, Risk Type, Risk Relationship, and Risk Region.\
-c. **Risk Source Information Display**: Explains why the object is considered risky in detail.
+**3.2.3.1 Trustformer Insight**
 
-<figure><img src=".gitbook/assets/image (40).png" alt=""><figcaption></figcaption></figure>
+**Good Credit**
 
-* **Risk Categories**: Supports screening for 43 risk categories.
-* **Risk Attribution**: View the risk attribution graph, which visualizes the propagation paths of all risk sources.
-* **View All Risk Sources**: If multiple risk sources exist, click \[Risk Details] to view all risk sources.
+<figure><img src=".gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
 
-d. **Behavior Overview**: Describes and displays key behaviors of the object on the blockchain.\
-e. **Trustformer Insights Summary**: Summarizes the risk monitoring results.
+* If the TCR score is above 600, the object is marked as having good credit.
 
-Good Credit
+**Risk Identified**
 
-<figure><img src=".gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
 
-a. TCR score of the object being screened. If the score exceeds 600, the result is displayed as "Good Credit."\
-b. **Behavior Overview**: Describes and displays key behaviors of the object on the blockchain.\
-c. **Insights**: Displays detected risk types.
+a. **TCR Score**
 
-3.2.4.2 Graph Analysis
+* Ranges from 0 to 1000 and is divided into five levels:
+  * Good: 600 < TCR ≤ 1000
+  * Low Risk: 500 < TCR ≤ 600
+  * Medium Risk: 400 < TCR ≤ 500
+  * High Risk: 200 < TCR ≤ 400
+  * Severe Risk: 0 < TCR ≤ 200
 
-<figure><img src=".gitbook/assets/image (37).png" alt=""><figcaption></figcaption></figure>
+b. **Risk Types**
 
-a. View recent transactions. Click the dropdown to select the maximum number of transactions to display in the graph.\
-b. **Graph Tool Area**: Supports fullscreen, zoom in, zoom out, reset, and download.\
-c. **Legend**: Explains the meaning of different styles of nodes and lines in the graph.\
-d. **Graph Display Canvas**:
+* Displays the types of risks involved, such as fraud, extortion, money laundering, sanctions, etc.\
+  Also identifies whether the object is linked to high-risk countries or restricted regions.
+* **“Linked” Risk Indicator**\
+  If the object is directly or indirectly connected to a blacklisted entity, it is marked with a **\[Linked]** tag.
 
-* Hover over any node to display its information, including: Entity Alias, Address, and Transaction Information.
-* Click any node to copy the address.
-* Nodes can be freely dragged and repositioned.
+**c. Risk Label Section**&#x20;
 
-e. **One-Click Fund Tracing**: Provides a shortcut to track funds.
+* Click **\[Explore More >]** to view all associated risk tags, including level, type, and transaction path.
 
-3.2.4.3 Historical Transactions
+**d.** **Risk Overview & Source Explanation**
 
-<figure><img src=".gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
+* Summarizes risk information.
+* Allows export of a **Risk Screening Report** in PDF format via **\[Generate Risk Screening Report]**.
 
-a. Switch between different categories of historical transactions. Click the text to view detailed historical transactions for the selected category.\
-b. **Filter Area**: Click to view detailed historical transactions based on specific filters.\
-c. **Filtered Historical Transaction Results Display Area**.
+**e. Token Transfer Records**
 
-#### 3.2.5 Generate Report
+* For transactions, displays token flow details. Click **\[Explore More >]** for additional info.
 
-<figure><img src=".gitbook/assets/screenshot-20241121-111137 (1).png" alt=""><figcaption></figcaption></figure>
+**f.** **Linked Risk Chains**
 
-a. After clicking, a PDF report of the risk screening results for the selected blockchain is generated based on the user's selected conditions.
+* Visualizes all direct or indirect links between the object and blacklisted entities.
+* Only displayed when relevant connections exist.
 
-<figure><img src=".gitbook/assets/image (19).png" alt=""><figcaption></figcaption></figure>
+**3.2.3.2 Graph Analysis**
 
-* **Select Report Type**: Choose the report type based on the intended use case.
-* **Select Number of Recent Transactions to Display in the Graph Section**.
-* Click \[Confirm] to submit the report generation request. Download the report via \[Personal Center] > \[Export Downloads].
+<figure><img src=".gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (64).png" alt=""><figcaption></figcaption></figure>
+a. **Transaction Count Settings**
+
+* Choose how many recent transactions to analyze (e.g., last 1, 5, or 10 transactions).
+
+b. **Graph Toolbar**
+
+* Includes full-screen mode, zoom in/out, reset view, export image, and other options.
+
+c. **Legend**
+
+* Uses icons or colors to distinguish regular addresses, blacklisted addresses, central nodes, transaction paths, etc.
+
+d. **Graph Interaction**
+
+* Hover over a node to view alias, address, and transaction direction
+* Click to copy address
+* Drag nodes to freely adjust layout
+
+e. **Jump to Fund Tracking**
+
+* One-click redirection to the **\[Fund Tracking]** module to further trace suspicious fund flows.
+
+**3.2.3.3 Historical Transaction Records**
+
+<figure><img src=".gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+
+a. **Transaction Type Switching**
+
+* Toggle views by transaction type: main transactions, internal transactions, token transfers, etc.
+
+b. **Transaction List Display**
+
+* Shows transaction details that match filter conditions, including time, sender/receiver, token type and amount, transaction hash, etc.
+
+**3.2.4 Report Generation**
+
+<figure><img src=".gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
+
+* Click **\[Generate Report]** to produce a PDF-format Risk Screening Report based on the selected object and blockchain.
+* All generated reports can be downloaded and managed under **\[Personal] > \[Export Download]**.
+
+<figure><img src=".gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
+
+For further details on modules such as Fund Tracking, Blacklist Appeal, and Transaction Graphs, please refer to other sections of the **Trustformer KYT User Manual**.
+
+We hope this guide helps you effectively use the **Risk Screening** feature of Trustformer KYT. If you have any questions or suggestions, please don’t hesitate to contact our support team.\
+Together, let’s build a more accurate and trustworthy Trustformer KYT platform.
+
+
+

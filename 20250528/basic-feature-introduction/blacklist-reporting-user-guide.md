@@ -13,7 +13,7 @@ To enhance the diversity and timeliness of data sources within the current Trust
 * **How to Use:**\
   Click the **"Blacklist Reporting"** button to open the reporting form window. Follow the subsequent instructions to complete the submission.
 
-<figure><img src="../.gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (11) (1).png" alt=""><figcaption></figcaption></figure>
 
 #### **2.2 Reporting via the KYT Official Website**
 
@@ -22,13 +22,13 @@ To enhance the diversity and timeliness of data sources within the current Trust
 * **How to Use:**\
   Click the button to open the reporting form window, where you can fill in and submit the report information.
 
-<figure><img src="../.gitbook/assets/image (10).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (10) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **3. Completing the Reporting Form**
 
 Once you click the reporting entry, a form window will appear. You will need to fill in the following fields:
 
-<figure><img src="../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (13) (1).png" alt=""><figcaption></figcaption></figure>
 
 #### **3.1 Reported Address**
 
@@ -68,7 +68,7 @@ Once you click the reporting entry, a form window will appear. You will need to 
 * **Filling Instructions:**\
   Ensure your contact information is accurate so administrators can reach you if necessary.
 
-<figure><img src="../.gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (14) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **4. Submitting the Report**
 

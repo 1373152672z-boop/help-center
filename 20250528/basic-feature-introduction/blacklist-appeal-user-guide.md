@@ -27,13 +27,13 @@ In the risk screening page of Trustformer KYT, the blacklist appeal option will 
 * **Instructions:**\
   Click the button and a pop-up **Appeal Form Window** (DIV modal) will appear.
 
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
 
 ### **3. Appeal Form Fields & Instructions**
 
 Once the appeal form window appears, please complete the following sections carefully:
 
-<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 #### **3.1 Blacklisted Address**
 

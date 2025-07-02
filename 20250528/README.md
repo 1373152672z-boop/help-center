@@ -15,7 +15,7 @@
 
 ### **3.1 Default Page**
 
-<figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
 **Page Structure**
 
@@ -32,7 +32,7 @@
 
 #### **3.2.1 Search & Chain Switching Area**
 
-<figure><img src=".gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 **a. Search Box**:
 
@@ -44,7 +44,7 @@
 
 #### **3.2.2 Basic Information Section**
 
-<figure><img src=".gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 Displays different fields based on the type of object (Address / Contract / Transaction):
 
@@ -75,7 +75,7 @@ Displays different fields based on the type of object (Address / Contract / Tran
 * Associated tokens
 * Total number of contract transactions
 
-<figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 **g. Bitcoin-Specific Support**:
 

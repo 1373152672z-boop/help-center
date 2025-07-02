@@ -115,7 +115,7 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 支持查看地址、合约、交易的历史交易详情信息，支持主链币交易、代币转账、合约内部转账的链上交易信息，支持按发送方和接收方查询历史交易详情信息。
 
-<figure><img src=".gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (109).png" alt=""><figcaption></figcaption></figure>
 
 ### 5 支持基于交易发生的节点，查看交易图谱关系 <a href="#id-5-zhi-chi-ji-yu-jiao-yi-fa-sheng-de-jie-dian-cha-kan-jiao-yi-tu-pu-guan-xi" id="id-5-zhi-chi-ji-yu-jiao-yi-fa-sheng-de-jie-dian-cha-kan-jiao-yi-tu-pu-guan-xi"></a>
 

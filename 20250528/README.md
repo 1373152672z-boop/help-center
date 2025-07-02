@@ -6,10 +6,10 @@
 
 ## 2. Use Cases
 
-* Conduct risk identification and security assessment for transactions or addresses (including regular and contract addresses);
-* Determine whether an address or transaction is associated with known risk entities or blacklisted accounts;
-* Quickly screen suspicious addresses or transactions for potential involvement in fraud, money laundering, scams, sanctions, or other high-risk activities;
-* Support compliance operations such as Customer Due Diligence (CDD), Know Your Customer (KYC), and Anti-Money Laundering (AML).
+* Conduct risk identification and security assessment for transactions or addresses (including regular and contract addresses)
+* Determine whether an address or transaction is associated with known risk entities or blacklisted accounts
+* Quickly screen suspicious addresses or transactions for potential involvement in fraud, money laundering, scams, sanctions, or other high-risk activities
+* Support compliance operations such as Customer Due Diligence (CDD), Know Your Customer (KYC), and Anti-Money Laundering (AML)
 
 ## 3. Feature Overview
 
@@ -20,13 +20,13 @@
 **Page Structure**
 
 * **Module Entry**:\
-  Click **\[Risk Screening]** on the homepage or in the left-hand navigation bar to enter the risk screening module.
+  Click **\[Risk Screening]** on the homepage or in the left-hand navigation bar to enter the risk screening module
 * **Search Box Functionality**:\
   Input an address, contract, or transaction hash, then click **\[Screening]** to initiate risk analysis.\
-  Intelligent risk screening is currently supported for regular addresses, contract addresses, and transactions.
+  Intelligent risk screening is currently supported for regular addresses, contract addresses, and transactions
 * **Supported Chains Display**:\
-  Lists supported major public blockchains and their data parsing statuses, including Ethereum, Bitcoin, BNB Chain, Tron, etc.\
-  The number of supported chains and parsing coverage is dynamically updated.
+  Lists supported major public blockchains and their data parsing statuses, including Ethereum, Bitcoin, BNB Chain, Tron, etc\
+  The number of supported chains and parsing coverage is dynamically updated
 
 ### **3.2 Risk Screening Results Page**
 
@@ -36,11 +36,11 @@
 
 **a. Search Box**:
 
-* Allows users to quickly modify the object under analysis without returning to the homepage.
+* Allows users to quickly modify the object under analysis without returning to the homepage
 
 **b. Multi-Chain Switching**:
 
-* Cross-chain screening is supported. Click the desired chain name to view results specific to that blockchain.
+* Cross-chain screening is supported. Click the desired chain name to view results specific to that blockchain
 
 #### **3.2.2 Basic Information Section**
 
@@ -79,13 +79,13 @@ Displays different fields based on the type of object (Address / Contract / Tran
 
 **g. Bitcoin-Specific Support**:
 
-* If multiple input/output addresses exist, click **\[**![](<.gitbook/assets/image (5).png>)**]** to view full address details.
+* If multiple input/output addresses exist, click **\[**![](<.gitbook/assets/image (5).png>)**]** to view full address details
 
 #### **3.2.3 Detailed Information Modules**
 
 <figure><img src=".gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
 
-Consists of three submodules: **Trustformer Insight**, **Graph Analysis**, and **Transaction Details**.
+Consists of three submodules: **Trustformer Insight**, **Graph Analysis**, and **Transaction Details**
 
 **3.2.3.1 Trustformer Insight**
 
@@ -93,7 +93,7 @@ Consists of three submodules: **Trustformer Insight**, **Graph Analysis**, and *
 
 <figure><img src=".gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
 
-* If the TCR score is above 600, the object is marked as having good credit.
+* If the TCR score is above 600, the object is marked as having good credit
 
 **Risk Identified**
 
@@ -110,28 +110,28 @@ a. **TCR Score**
 
 b. **Risk Types**
 
-* Displays the types of risks involved, such as fraud, extortion, money laundering, sanctions, etc.\
-  Also identifies whether the object is linked to high-risk countries or restricted regions.
-* **“Linked” Risk Indicator**\
-  If the object is directly or indirectly connected to a blacklisted entity, it is marked with a **\[Linked]** tag.
+* Displays the types of risks involved, such as fraud, extortion, money laundering, sanctions, etc
+* Also identifies whether the object is linked to high-risk countries or restricted regions
+* **“Linked” Risk Indicator**
+  * If the object is directly or indirectly connected to a blacklisted entity, it is marked with a **\[Linked]** tag
 
 **c. Risk Label Section**&#x20;
 
-* Click **\[Explore More >]** to view all associated risk tags, including level, type, and transaction path.
+* Click **\[Explore More >]** to view all associated risk tags, including level, type, and transaction path
 
 **d.** **Risk Overview & Source Explanation**
 
-* Summarizes risk information.
-* Allows export of a **Risk Screening Report** in PDF format via **\[Generate Risk Screening Report]**.
+* Summarizes risk information
+* Allows export of a **Risk Screening Report** in PDF format via **\[Generate Risk Screening Report]**
 
 **e. Token Transfer Records**
 
-* For transactions, displays token flow details. Click **\[Explore More >]** for additional info.
+* For transactions, displays token flow details. Click **\[Explore More >]** for additional info
 
 **f.** **Linked Risk Chains**
 
-* Visualizes all direct or indirect links between the object and blacklisted entities.
-* Only displayed when relevant connections exist.
+* Visualizes all direct or indirect links between the object and blacklisted entities
+* Only displayed when relevant connections exist
 
 **3.2.3.2 Graph Analysis**
 
@@ -139,15 +139,15 @@ b. **Risk Types**
 
 a. **Transaction Count Settings**
 
-* Choose how many recent transactions to analyze (e.g., last 1, 5, or 10 transactions).
+* Choose how many recent transactions to analyze (e.g., last 1, 5, or 10 transactions)
 
 b. **Graph Toolbar**
 
-* Includes full-screen mode, zoom in/out, reset view, export image, and other options.
+* Includes full-screen mode, zoom in/out, reset view, export image, and other options
 
 c. **Legend**
 
-* Uses icons or colors to distinguish regular addresses, blacklisted addresses, central nodes, transaction paths, etc.
+* Uses icons or colors to distinguish regular addresses, blacklisted addresses, central nodes, transaction paths, etc
 
 d. **Graph Interaction**
 
@@ -157,7 +157,7 @@ d. **Graph Interaction**
 
 e. **Jump to Fund Tracking**
 
-* One-click redirection to the **\[Fund Tracking]** module to further trace suspicious fund flows.
+* One-click redirection to the **\[Fund Tracking]** module to further trace suspicious fund flows
 
 **3.2.3.3 Historical Transaction Records**
 
@@ -165,18 +165,18 @@ e. **Jump to Fund Tracking**
 
 a. **Transaction Type Switching**
 
-* Toggle views by transaction type: main transactions, internal transactions, token transfers, etc.
+* Toggle views by transaction type: main transactions, internal transactions, token transfers, etc
 
 b. **Transaction List Display**
 
-* Shows transaction details that match filter conditions, including time, sender/receiver, token type and amount, transaction hash, etc.
+* Shows transaction details that match filter conditions, including time, sender/receiver, token type and amount, transaction hash, etc
 
 **3.2.4 Report Generation**
 
 <figure><img src=".gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
 
-* Click **\[Generate Report]** to produce a PDF-format Risk Screening Report based on the selected object and blockchain.
-* All generated reports can be downloaded and managed under **\[Personal] > \[Export Download]**.
+* Click **\[Generate Report]** to produce a PDF-format Risk Screening Report based on the selected object and blockchain
+* All generated reports can be downloaded and managed under **\[Personal] > \[Export Download]**
 
 <figure><img src=".gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
 

@@ -11,3 +11,4 @@
 * [黑名单举报使用指南](ji-chu-gong-neng-jie-shao/hei-ming-dan-ju-bao-shi-yong-zhi-nan.md)
 * [黑名单申诉使用指南](ji-chu-gong-neng-jie-shao/hei-ming-dan-shen-su-shi-yong-zhi-nan.md)
 * [子账号使用指南](ji-chu-gong-neng-jie-shao/zi-zhang-hao-shi-yong-zhi-nan.md)
+* [收藏地址使用指南](ji-chu-gong-neng-jie-shao/shou-cang-di-zhi-shi-yong-zhi-nan.md)

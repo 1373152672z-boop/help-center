@@ -11,3 +11,4 @@
 * [Blacklist Reporting User Guide](basic-feature-introduction/blacklist-reporting-user-guide.md)
 * [Blacklist Appeal User Guide](basic-feature-introduction/blacklist-appeal-user-guide.md)
 * [Sub-Account User Guide](basic-feature-introduction/sub-account-user-guide.md)
+* [Page](basic-feature-introduction/page.md)

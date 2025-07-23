@@ -1,4 +1,4 @@
-# Page
+# Favorite Addresses User Guide
 
 ## **1. Feature Overview**
 
@@ -8,7 +8,7 @@ By assigning multiple private tags and adding remarks, users can efficiently man
 ## **2. Quick Start**
 
 **Navigation Entry**\
-Main Navigation Menu: A new **“Favorite Addresses”** section has been added to the left-side navigation panel.
+Main Navigation Menu: A new **“Favorites”** section has been added to the left-side navigation panel.
 
 <figure><img src="../.gitbook/assets/image (96).png" alt=""><figcaption></figcaption></figure>
 

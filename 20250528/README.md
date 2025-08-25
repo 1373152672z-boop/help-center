@@ -188,6 +188,6 @@
 
 <figure><img src=".gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
 
-如需了解更多功能模块说明，例如资金追踪、黑名单申诉、交易图谱等，请参阅《Trustformer KYT 用户手册》其他章节。
+&#x20;       如需了解更多功能模块说明，例如资金追踪、黑名单申诉、交易图谱等，请参阅《Trustformer KYT 用户手册》其他章节。
 
-希望本手册能帮助您顺利使用Trustformer KYT的“ 风险筛查”功能。如有任何疑问或建议，请随时联系我们的客服人员。让我们一起为打造一个更准确、更可靠的Trustformer KYT而努力！
+&#x20;       希望本手册能帮助您顺利使用Trustformer KYT的“ 风险筛查”功能。如有任何疑问或建议，请随时联系我们的客服人员。

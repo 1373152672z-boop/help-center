@@ -88,5 +88,4 @@ After completing all required fields in the reporting form, click the **“Submi
 * Uploaded images should be relevant to the report and must not contain illegal content, violations, or infringement of others’ privacy.
 * Make sure your contact details are accurate so that administrators can follow up with you if needed.
 
-We hope this guide helps you make full use of the **Blacklist Reporting** feature in Trustformer KYT. If you have any questions or suggestions, please feel free to contact our support team.\
-Let’s work together to build a more accurate and reliable Trustformer KYT!
+We hope this guide helps you make full use of the **Blacklist Reporting** feature in Trustformer KYT. If you have any questions or suggestions, please feel free to contact our support team.

@@ -182,8 +182,7 @@ b. **Transaction List Display**
 
 For further details on modules such as Fund Tracking, Blacklist Appeal, and Transaction Graphs, please refer to other sections of the **Trustformer KYT User Manual**.
 
-We hope this guide helps you effectively use the **Risk Screening** feature of Trustformer KYT. If you have any questions or suggestions, please don’t hesitate to contact our support team.\
-Together, let’s build a more accurate and trustworthy Trustformer KYT platform.
+We hope this guide helps you effectively use the **Risk Screening** feature of Trustformer KYT. If you have any questions or suggestions, please don’t hesitate to contact our support team.
 
 
 

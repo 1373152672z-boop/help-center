@@ -84,5 +84,4 @@ After filling in all required fields (and uploading an image if applicable), cli
 * **Be Patient:**\
   Appeal reviews may take some time. Please be patient and **do not resubmit the same appeal repeatedly**, as this may increase the workload of administrators and delay the process.
 
-We hope this guide helps you effectively use the **Blacklist Appeal** feature in Trustformer KYT. If you have any questions or suggestions, feel free to contact our support team.\
-Let’s work together to make Trustformer KYT more fair, accurate, and reliable.
+We hope this guide helps you effectively use the **Blacklist Appeal** feature in Trustformer KYT. If you have any questions or suggestions, feel free to contact our support team.

@@ -71,5 +71,3 @@ In the top-right corner menu, enterprise users will see a new **"Sub-Account Man
 <figure><img src="../.gitbook/assets/image (7) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 We hope this guide helps you successfully use the **Sub-Account** feature in Trustformer KYT. If you have any questions or suggestions, please feel free to contact our customer support team.
-
-Let’s work together to build a more accurate and reliable Trustformer KYT system!

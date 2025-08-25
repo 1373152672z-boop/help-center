@@ -66,4 +66,4 @@
 
 <figure><img src="../.gitbook/assets/image (11) (1).png" alt=""><figcaption></figcaption></figure>
 
-&#x20;       希望本手册能帮助您顺利使用Trustformer KYT的“子账号”功能。如有任何疑问或建议，请随时联系我们的客服人员。让我们一起为打造一个更准确、更可靠的Trustformer KYT而努力！
+&#x20;       希望本手册能帮助您顺利使用Trustformer KYT的“子账号”功能。如有任何疑问或建议，请随时联系我们的客服人员。

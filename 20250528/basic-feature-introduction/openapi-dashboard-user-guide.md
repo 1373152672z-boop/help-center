@@ -8,7 +8,21 @@ hidden: true
 
 The OPENAPI Dashboard is designed to provide product teams, risk control personnel, and operations staff with comprehensive, real-time, and accurate data analytics. By clearly presenting key metrics and trends, it helps users identify potential issues, evaluate the effectiveness of risk controls, and supports product optimization, risk strategy adjustments, and operational decision-making.
 
-<figure><img src="../.gitbook/assets/image (107).png" alt=""><figcaption></figcaption></figure>
+## II. Core Features
+
+The OPENAPI Dashboard offers the following core features:
+
+* Displays overall trends and distribution of API call activities.
+* Shows the volume and trend of alerts across different risk levels.
+* Analyzes the distribution of risks and their severity across major blockchains.
+* Provides real-time alerts for the latest addresses and transactions.
+* Supports multiple time intervals for data queries (last 1 day, last 7 days).
+
+## III. User Guide
+
+### **1. Key Metrics Overview**
+
+On the dashboard homepage, you can quickly review the following key indicators:
 
 * **Total API Calls**: Total number of OPENAPI interface calls.
 * **Today’s API Calls**: Number of API calls made on the current day.
@@ -17,17 +31,16 @@ The OPENAPI Dashboard is designed to provide product teams, risk control personn
 
 <figure><img src="../.gitbook/assets/image (101).png" alt=""><figcaption></figcaption></figure>
 
-**2. Time Range Filter**
+### **2. Time Range Filter**
 
 You can filter chart data by different time ranges. Available options include:
 
 * **Last 1 Day (default)**: Displays data from the past 24 hours.
 * **Last 7 Days**: Displays data from the past seven days.
-*
 
-    <figure><img src="../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (102).png" alt=""><figcaption></figcaption></figure>
 
-**3. Chart Modules**
+### **3. Chart Modules**
 
 **3.1 API Call Trends (Line Chart)**\
 Displays the number of daily API calls. By default, it shows data from the past 14 days. The line chart provides a clear view of API usage trends.
@@ -35,7 +48,7 @@ Displays the number of daily API calls. By default, it shows data from the past 
 <figure><img src="../.gitbook/assets/image (103).png" alt=""><figcaption></figcaption></figure>
 
 **3.2 Risk Level Distribution (Pie Chart)**\
-Displays the number of risk hits across the following levels: Critical, High, Medium, Low, and No Risk. The pie chart helps you quickly understand the proportion of each risk level.
+Displays the number of risk hits across the following levels: Severe, High, Medium, Low, and No Risk. The pie chart helps you quickly understand the proportion of each risk level.
 
 <figure><img src="../.gitbook/assets/image (104).png" alt=""><figcaption></figcaption></figure>
 
@@ -49,9 +62,9 @@ Displays daily risk hit trends by risk level. By default, it shows data from the
 
 <figure><img src="../.gitbook/assets/image (106).png" alt=""><figcaption></figcaption></figure>
 
-**4. Real-Time Scrolling Alert List**
+### **4. Real-Time Scrolling Alert List**
 
-At the bottom of the dashboard, a real-time scrolling list updates every 3 seconds, displaying the 10 most recent address/transaction alerts. Each record contains the following fields:
+At the bottom of the dashboard, a real-time scrolling list updates every 3 seconds, shows the latest 10 address/transaction alerts. Each record contains the following fields:
 
 * **Alert Time**: Timestamp of the alert.
 * **Address or Transaction Hash**: The address or transaction hash that triggered the alert.

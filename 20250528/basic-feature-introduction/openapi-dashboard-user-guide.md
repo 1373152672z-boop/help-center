@@ -1,7 +1,3 @@
----
-hidden: true
----
-
 # OPENAPI Dashboard User Guide
 
 ## I. Overview

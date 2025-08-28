@@ -16,7 +16,7 @@ OPENAPI 仪表盘仪表盘具备以下核心功能：
 * 显示不同风险等级命中情况的数量及趋势。
 * 分析各主网上的风险分布与等级分布。
 * 实时展示最新的地址与交易告警信息。
-* 支持多种时间区间选择进行查询（近 1 天）。
+* 支持多种时间区间选择进行查询（近 1 天、近 7 天）。
 
 ### 三、功能使用指南
 
@@ -36,6 +36,7 @@ OPENAPI 仪表盘仪表盘具备以下核心功能：
 您可以通过时间范围筛选功能，查看不同时间段内的图表数据。支持以下时间范围选择：
 
 * **近1天**（默认）：显示最近一天的数据。
+* **近7天**（默认）：显示最近七天的数据。
 
 <figure><img src="../.gitbook/assets/image (124).png" alt=""><figcaption></figcaption></figure>
 
@@ -63,7 +64,7 @@ OPENAPI 仪表盘仪表盘具备以下核心功能：
 
 &#x20;       展示每日风险命中趋势图，按风险等级分类。，默认展示最近14天的数据。通过堆叠柱状图，您可以了解每日不同风险等级的命中情况及其变化趋势。
 
-<figure><img src="../.gitbook/assets/image (122).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (125).png" alt=""><figcaption></figcaption></figure>
 
 #### 4. 实时滚动报警列表
 

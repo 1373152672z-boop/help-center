@@ -56,7 +56,7 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 （2）在Trustformer Insight，提供Trustformer KYT算法进行风险建模分析的主要信息，包括TCR信用分值、风险类型、风险标签、风险构成要素和风险来源，而且提供风险钱包地址的截止目前活动状态和宏观行为活动分析
 
-<figure><img src=".gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
 
 以上图示例，insight模块主要包含了地址活跃的主链、地址标签、实体信息、余额、最后活跃时间、最后活动了交易行为事件信息等
 

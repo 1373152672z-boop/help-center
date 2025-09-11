@@ -44,7 +44,7 @@
 
 <figure><img src=".gitbook/assets/screenshot-20250701-162643 (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src=".gitbook/assets/screenshot-20250701-164026.png" alt=""><figcaption></figcaption></figure>
 
@@ -77,7 +77,7 @@
 * 关联代币
 * 合约累计交易次数
 
-<figure><img src=".gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 **g. Bitcoin 特殊场景支持**：
 
@@ -93,7 +93,7 @@
 
 信用良好
 
-<figure><img src=".gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 
 
@@ -186,7 +186,7 @@
 * 点击【Generate Report】，系统将基于当前筛查对象和选定链生成风险筛查报告（PDF 格式）
 * 所有已生成的报告可前往【Personal】 > 【Export Download】页面集中下载与管理
 
-<figure><img src=".gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
 
 &#x20;       如需了解更多功能模块说明，例如资金追踪、黑名单申诉、交易图谱等，请参阅《Trustformer KYT 用户手册》其他章节。
 

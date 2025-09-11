@@ -20,11 +20,11 @@ Trustformer系统的风险类型共43种，包括美国政府披露的制裁名�
 
 （1）涉及美国政治黑名单，SDN名单为主，也参考SEC、CFTC的监管政策 （下面图片为美国政治黑名单相关的风险地址查询）
 
-<figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 （2）涉嫌黑客、盗窃、赌博、色情、非法交易、暗网交易、混币、儿童犯罪 （下面图片为盗窃相关的风险地址查询）
 
-<figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
 
 （3）涉嫌虚假金融活动、合约审计、赌博、诈骗等风险资金（下面图片为诈骗相关的风险地址查询）
 

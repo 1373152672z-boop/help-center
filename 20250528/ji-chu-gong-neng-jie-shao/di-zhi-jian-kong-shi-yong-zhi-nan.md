@@ -36,7 +36,7 @@ hidden: true
    * **通知邮箱**
    * **状态**（开启 / 关闭）
 
-##
+<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 
 ### 2.2 新增监控地址
 
@@ -62,14 +62,14 @@ hidden: true
 * 默认通知邮箱：系统自动填入当前用户的注册邮箱
 * 自定义通知邮箱：可新增最多 5 个邮箱
 
-
+<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
 ### 2.3 编辑或删除监控任务
 
 * **编辑任务**：点击任务右侧【编辑】，可修改所有字段（链、币种、条件、邮箱等）。
 * **删除任务**：点击【删除】，系统会要求二次确认，避免误操作。
 
-
+<figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
 
 ### 2.4 查看实时监控动态
 
@@ -88,6 +88,8 @@ hidden: true
 
 * 支持按 **时间、地址、主链、币种** 进行筛选。
 
+<figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+
 ### 2.5 注意事项
 
 * 单个用户最多可添加 **20 个监控地址**；
@@ -95,5 +97,5 @@ hidden: true
 * 邮箱提醒为默认通知方式，最多可额外新增 **5 个邮箱**；
 * 若金额或数量条件留空，则系统默认**不限制**，即全量监控。
 
-
+希望本手册能帮助您顺利使用Trustformer KYT的“地址监控”功能。如有任何疑问或建议，请随时联系我们的客服人员。
 

@@ -13,3 +13,4 @@
 * [子账号使用指南](ji-chu-gong-neng-jie-shao/zi-zhang-hao-shi-yong-zhi-nan.md)
 * [收藏地址使用指南](ji-chu-gong-neng-jie-shao/shou-cang-di-zhi-shi-yong-zhi-nan.md)
 * [OPENAPI 仪表盘使用指南](ji-chu-gong-neng-jie-shao/openapi-yi-biao-pan-shi-yong-zhi-nan.md)
+* [地址监控使用指南](ji-chu-gong-neng-jie-shao/di-zhi-jian-kong-shi-yong-zhi-nan.md)

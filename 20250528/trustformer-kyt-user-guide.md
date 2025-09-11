@@ -64,7 +64,7 @@ You can use the Trustformer KYT tool to investigate the risks associated with th
   This section provides the main results of risk modeling analysis conducted by the Trustformer KYT algorithm. It includes the TCR score, risk types, risk tags, contributing factors, and sources of risk. Additionally, it offers insights into the wallet address's current activity status and macro-level behavioral patterns.\
   Example details include the active main chain, address tags, entity information, balance, last active time, transaction activities, and the wallet’s age.
 
-<figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 
 * **Risk Investigation Focus**:\
   Key aspects to review include the Trustformer TCR score, its contributing factors, and risk sources. A TCR score below 200 indicates a high-risk wallet address.
@@ -84,7 +84,7 @@ You can use the Trustformer KYT tool to investigate the risks associated with th
 
 For addresses with high TCR scores, the details page includes the public chain information, entity labels, Trustformer TCR score, and insights based on historical transactions and graph relationships. Trustformer KYT determines the address to have no associated risks.
 
-<figure><img src=".gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **2. Transaction Risk Investigation Details**
 
@@ -92,13 +92,13 @@ For addresses with high TCR scores, the details page includes the public chain i
 
 The details page displays elements such as the main blockchain, transaction labels, TCR scores, risk types, risk tags, sources, contributing factors, and transmission pathways.
 
-<figure><img src=".gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 **2.2 Non-Risky Transactions**
 
 The page includes the main blockchain, significant addresses involved, behavior-related tags, Trustformer scores, risk scan results, and transaction summaries.
 
-<figure><img src=".gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **3. Smart Contract Investigation**
 
@@ -106,7 +106,7 @@ The page includes the main blockchain, significant addresses involved, behavior-
 
 The contract details page includes factors such as the blockchain network, contract details, behavior attributes, TCR score, risk types, tags, sources, and nodes.
 
-<figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 **3.2 Non-Risky Smart Contract Details**
 

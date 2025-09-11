@@ -12,13 +12,13 @@ To address these needs and enhance system flexibility and manageability, the **S
 
 On the user account details page, if the current account is an enterprise version, a **"Sub-Account Management"** entry will appear.
 
-<figure><img src="../.gitbook/assets/image (3) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (3) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 #### (2) Top-Right Menu
 
 In the top-right corner menu, enterprise users will see a new **"Sub-Account Management"** option.
 
-<figure><img src="../.gitbook/assets/image (4) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (4) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Creating and Editing Sub-Accounts
 

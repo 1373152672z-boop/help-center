@@ -72,4 +72,4 @@ You can click on an alert record to navigate to the corresponding address/transa
 
 <figure><img src="../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
 
-We hope this manual helps you effectively use the Trustformer KYT **Dashboard** feature. By leveraging its data analytics and visualization tools, you can make better-informed decisions and strengthen risk management. If you have any questions or feedback, please feel free to contact our support team.
+We hope this guide helps you successfully use the **OPENAPI Dashboard** feature in Trustformer KYT. If you have any questions or suggestions, please feel free to contact our customer support team.

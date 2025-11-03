@@ -5,13 +5,9 @@
 ### **1.1 Through Trustformer address searches, two categories of information can be output:**
 
 * **Address:**\
-  Includes the TCR credit score of the address, risk types, risk tags, risk sources, and risk nodes (hierarchy levels).
+  Includes the TCR credit score of the address, risk types, risk tags, risk sources, and risk nodes.
 * **Transaction:**\
-  Includes the TCR credit score of the transaction, risk types, risk tags, risk sources, and risk nodes (hierarchy levels).
-
-### **1.2 Explanation of Risk Nodes (Hierarchy Levels):**
-
-Risk nodes (hierarchy levels) refer to the hierarchical relationship between the queried address or transaction and associated risky addresses. These could be directly involved counterparties or indirectly linked addresses involved in transactions with potential risks. If the risk is indirect, the node indicates its position and level within the chain of the indirect risk transaction.
+  Includes the TCR credit score of the transaction, risk types, risk tags, risk sources, and risk nodes.
 
 ## **2. What Can Risk Tags in the Trustformer System Reveal?**
 

@@ -57,7 +57,7 @@ The Trustformer system can identify 43 types of risks, including hacking, theft,
 ### **3.2 Risk Levels:**
 
 * **Direct Risks**
-* **Indirect Risks:** The Trustformer system can trace up to five levels of indirect risks.
+* **Indirect Risks**
 
 ### **3.3 Risk Traceability:**
 

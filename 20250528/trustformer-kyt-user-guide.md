@@ -16,7 +16,7 @@ Trustformer KYT evaluates crypto wallet risks related to AML/CFT/FATF and sancti
 
 ### **3、**&#x43;ryptocurrency Investigations
 
-Analyze wallet creation details, transaction activities, and their network connections with visualization features. Identify transaction activities, asset flows, and potential risk factors in OTC trading. Whether actively or passively involved with illicit funds or sanctioned wallets, addresses may become associated with risks, leading to frozen assets, compliance scrutiny, or legal consequences. Trustformer KYT Desk allows background investigations to assess and mitigate these risks, safeguarding wallet credibility, cryptocurrency security, and transactional safety.
+Analyze wallet creation details, transaction activities, and their chain connections with visualization features. Identify transaction activities, asset flows, and potential risk factors in OTC trading. Whether actively or passively involved with illicit funds or sanctioned wallets, addresses may become associated with risks, leading to frozen assets, compliance scrutiny, or legal consequences. Trustformer KYT Desk allows background investigations to assess and mitigate these risks, safeguarding wallet credibility, cryptocurrency security, and transactional safety.
 
 ## II.、KYT Risk Assessment for OTC Payments and Receipts <a href="#er-chang-wai-jiao-yi-shou-fu-kuan-kyt-feng-xian-diao-cha" id="er-chang-wai-jiao-yi-shou-fu-kuan-kyt-feng-xian-diao-cha"></a>
 
@@ -104,13 +104,13 @@ The page includes the main blockchain, significant addresses involved, behavior-
 
 **3.1 Risky Smart Contract Details**
 
-The contract details page includes factors such as the blockchain network, contract details, behavior attributes, TCR score, risk types, tags, sources, and nodes.
+The contract details page includes factors such as the chain, contract details, behavior attributes, TCR score, risk types, tags, sources, and nodes.
 
 <figure><img src=".gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 
 **3.2 Non-Risky Smart Contract Details**
 
-The page displays the blockchain network, entity labels, contract identifiers, TCR scores, and a risk-free evaluation based on historical transactions and graph relationships.
+The page displays the chain, entity labels, contract identifiers, TCR scores, and a risk-free evaluation based on historical transactions and graph relationships.
 
 <figure><img src=".gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
 

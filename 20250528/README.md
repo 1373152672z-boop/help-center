@@ -2,7 +2,7 @@
 
 ## 1. Website
 
-[https://kyt.trustformer.info/#/search](https://kyt.trustformer.info/#/search)
+[https://kyt.trustformer.info/#/screening](https://kyt.trustformer.info/#/screening)
 
 ## 2. Use Cases
 

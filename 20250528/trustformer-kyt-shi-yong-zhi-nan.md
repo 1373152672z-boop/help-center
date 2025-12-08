@@ -87,7 +87,7 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 #### **2.1 有风险的交易详情页**
 
-显示了**交易的要素，主网公链、标签、**&#x4EA4;易的Trustformer TCR评分、风险类型、风险标签、风险来源、风险因素、风险传递关系
+显示了**交易的要素，主链、标签、**&#x4EA4;易的Trustformer TCR评分、风险类型、风险标签、风险来源、风险因素、风险传递关系
 
 <figure><img src=".gitbook/assets/screenshot-20250701-162643 (2).png" alt=""><figcaption></figcaption></figure>
 
@@ -95,13 +95,13 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 <figure><img src=".gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
-以上图为例，页面包含主要交易发生的主网公链，重要的交易地址、行为相关和实体相关的标签，Trustformer score评分，风险威胁扫描结论，交易行为的概要。
+以上图为例，页面包含主要交易发生的主链，重要的交易地址、行为相关和实体相关的标签，Trustformer score评分，风险威胁扫描结论，交易行为的概要。
 
 ### 3 合约调查 <a href="#id-3-he-yue-diao-cha" id="id-3-he-yue-diao-cha"></a>
 
 #### **3.1 有风险的合约地址调查详情页**
 
-合约详情页，包含**合约要素和智能合约运行的主网公链、合约详情要素、行为要素，还包含**合约的Trustformer TCR评分、风险类型、风险标签、风险来源、风险节点
+合约详情页，包含**合约要素和智能合约运行的主链、合约详情要素、行为要素，还包含**合约的Trustformer TCR评分、风险类型、风险标签、风险来源、风险节点
 
 <figure><img src=".gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
 

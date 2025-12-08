@@ -2,7 +2,7 @@
 
 ## 1、网址
 
-[https://kyt.trustformer.info/#/search](https://kyt.trustformer.info/#/search)
+[https://kyt.trustformer.info/#/screening](https://kyt.trustformer.info/#/screening)
 
 ## 2、使用场景
 

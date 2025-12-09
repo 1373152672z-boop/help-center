@@ -18,7 +18,7 @@
 1. **入口定位**：当满足上述条件时，在风险检测结果页面，您会看到“请联系我们按钮
 2. **操作指引**：击该按钮，系统就会弹出申诉页面div弹窗。
 
-<figure><img src="../.gitbook/assets/image (2) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 三、申诉页面内容及填写
 

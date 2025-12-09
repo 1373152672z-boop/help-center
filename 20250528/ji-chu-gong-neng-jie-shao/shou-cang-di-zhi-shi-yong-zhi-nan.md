@@ -25,6 +25,10 @@
 * **标签筛选**：点击标签快速过滤同类地址
 * **关键词搜索**：支持地址、标签、备注内容模糊搜索
 
+若包含多个**私有标签**，可点击图标![](<../.gitbook/assets/image (1).png>)查看所有
+
+<figure><img src="../.gitbook/assets/收藏5.png" alt=""><figcaption></figcaption></figure>
+
 #### 2. 添加收藏地址
 
 **入口1**：风险筛查页面地址右侧「收藏」按钮

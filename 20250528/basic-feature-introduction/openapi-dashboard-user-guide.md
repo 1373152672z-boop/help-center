@@ -10,7 +10,7 @@ The OPENAPI Dashboard offers the following core features:
 
 * Displays overall trends and distribution of API call activities.
 * Shows the volume and trend of alerts across different risk levels.
-* Analyzes the distribution of risks and their severity across major blockchains.
+* Analyzes the distribution of risks and their severity across major chains.
 * Provides real-time alerts for the latest addresses and transactions.
 * Supports multiple time intervals for data queries (last 1 day, last 7 days).
 
@@ -49,7 +49,7 @@ Displays the number of risk hits across the following levels: Severe, High, Medi
 <figure><img src="../.gitbook/assets/image (104).png" alt=""><figcaption></figcaption></figure>
 
 **3.3 Risk Statistics by Mainnet (Stacked Bar Chart)**\
-Shows the number of alerts across different mainnets, categorized by risk level. The stacked bar chart allows you to clearly observe how alerts are distributed by severity across blockchains.
+Shows the number of alerts across different mainnets, categorized by risk level. The stacked bar chart allows you to clearly observe how alerts are distributed by severity across chains.
 
 <figure><img src="../.gitbook/assets/image (105).png" alt=""><figcaption></figcaption></figure>
 
@@ -65,7 +65,7 @@ At the bottom of the dashboard, a real-time scrolling list updates every 3 secon
 * **Alert Time**: Timestamp of the alert.
 * **Address or Transaction Hash**: The address or transaction hash that triggered the alert.
 * **Risk Type**: The type of risk detected.
-* **Blockchain Network**: The network where the alert occurred.
+* **Chain**: The chain where the alert occurred.
 * **Risk Level**: The severity of the risk.
 
 You can click on an alert record to navigate to the corresponding address/transaction detail page for more information.

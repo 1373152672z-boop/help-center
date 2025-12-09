@@ -34,7 +34,7 @@ Go to the left menu **\[Address Monitoring]** — the system will show the list 
 * **Notification Email**
 * **Status:** On / Off
 
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/地址监控1.png" alt=""><figcaption></figcaption></figure>
 
 #### 2.2 Add a Monitored Address
 
@@ -59,14 +59,14 @@ Click **\[Add Monitoring]** to open the new task configuration screen.
 * **Default notification email:** the system auto-fills the current user’s registered email.
 * **Custom notification emails:** you can add up to 5 additional email addresses.
 
-<figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/地址监控2.png" alt=""><figcaption></figcaption></figure>
 
 #### 2.3 Edit or Delete a Monitoring Task
 
 * **Edit task:** Click **\[Edit]** on the right side of a task to modify any field (chain, currency, conditions, emails, etc.).
 * **Delete task:** Click **\[Delete]** — the system will require a confirmation step to prevent accidental deletion.
 
-<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/地址监控3.png" alt=""><figcaption></figcaption></figure>
 
 #### 2.4 View Real-time Monitoring Activity
 
@@ -92,6 +92,8 @@ Support filtering by time, address, chain, and currency.
 * Email alerts are the default notification method; you may add up to 5 additional email addresses.
 * If amount or quantity conditions are left blank, the system treats them as unrestricted (i.e., full monitoring).
 
-<figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/地址监控4.png" alt=""><figcaption></figcaption></figure>
+
+
 
 We hope this guide helps you successfully use the **Address Monitoring** feature in Trustformer KYT. If you have any questions or suggestions, please feel free to contact our customer support team.

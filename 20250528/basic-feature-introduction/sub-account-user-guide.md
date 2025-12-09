@@ -12,13 +12,13 @@ To address these needs and enhance system flexibility and manageability, the **S
 
 On the user account details page, if the current account is an enterprise version, a **"Sub-Account Management"** entry will appear.
 
-<figure><img src="../.gitbook/assets/image (3) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/子账号1.png" alt=""><figcaption></figcaption></figure>
 
 #### (2) Top-Right Menu
 
 In the top-right corner menu, enterprise users will see a new **"Sub-Account Management"** option.
 
-<figure><img src="../.gitbook/assets/image (4) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/子账号2.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Creating and Editing Sub-Accounts
 
@@ -26,9 +26,7 @@ In the top-right corner menu, enterprise users will see a new **"Sub-Account Man
 
 **Access Point:** On the Sub-Account Management page, click the button to open the **Create Sub-Account** pop-up window.
 
-<figure><img src="../.gitbook/assets/image (5) (1) (1).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../.gitbook/assets/image (6) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/子账号3.png" alt=""><figcaption></figcaption></figure>
 
 **Pop-up Content:**
 
@@ -50,7 +48,7 @@ In the top-right corner menu, enterprise users will see a new **"Sub-Account Man
 
 ### 4. Sub-Account Status Management
 
-<figure><img src="../.gitbook/assets/image (8) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/子账号4.png" alt=""><figcaption></figcaption></figure>
 
 #### (1) Enable/Disable Sub-Account
 
@@ -68,6 +66,6 @@ In the top-right corner menu, enterprise users will see a new **"Sub-Account Man
 
 * After logging in with a sub-account, the **User Details** page will display a **sub-account icon and label** next to the username, indicating that the current user is a sub-account.
 
-<figure><img src="../.gitbook/assets/image (7) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/子账号5.png" alt=""><figcaption></figcaption></figure>
 
 We hope this guide helps you successfully use the **Sub-Account** feature in Trustformer KYT. If you have any questions or suggestions, please feel free to contact our customer support team.

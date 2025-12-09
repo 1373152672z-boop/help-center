@@ -25,7 +25,7 @@
 
 * Activities involving hacking, theft, gambling, pornography, illegal trading, darknet transactions, coin mixing, and child exploitation. _(The image below illustrates a query result for theft-related risk addresses.)_
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 * Risks involving fraudulent financial activities, contract audits, gambling, and scams. _(The image below illustrates a query result for scam-related risk addresses.)_
 

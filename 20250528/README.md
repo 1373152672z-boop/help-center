@@ -32,7 +32,7 @@
 
 #### **3.2.1 Search & Chain Switching Area**
 
-<figure><img src=".gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 **a. Search Box**:
 

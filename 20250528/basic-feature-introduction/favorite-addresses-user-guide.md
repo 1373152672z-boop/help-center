@@ -3,7 +3,7 @@
 ## **1. Feature Overview**
 
 Users can favorite frequently tracked wallet addresses to facilitate future risk screening.\
-By assigning multiple private tags and adding remarks, users can efficiently manage their favorited addresses.
+By assigning multiple private label and adding remarks, users can efficiently manage their favorited addresses.
 
 ## **2.** Feature Details
 
@@ -15,8 +15,8 @@ By assigning multiple private tags and adding remarks, users can efficiently man
 
 * **Address**:\
   Supports one-click copy. Clicking the address will redirect to the **Risk Screening** page for detailed information.
-* **Private Tags**:\
-  User-defined labels (up to 5 tags, each ≤ 50 characters; supports Chinese, English, numbers, and spaces).
+* **Private Label**:\
+  User-defined labels (up to 5 label, each ≤ 50 characters; supports Chinese, English, numbers, and spaces).
 * **Remarks**:\
   Multi-line input supported; up to 100 characters.
 * **Favorited Time**:\
@@ -24,13 +24,17 @@ By assigning multiple private tags and adding remarks, users can efficiently man
 
 **Operations**
 
-* **Edit**: Modify private tags or remarks.
+* **Edit**: Modify private label or remarks.
 * **Remove from Favorites**: Delete the record (requires confirmation).
 
 **Filtering & Search**
 
-* **Tag Filter**: Click on any tag to quickly filter addresses with the same label.
-* **Keyword Search**: Supports fuzzy search by address, tags, or remarks.
+* **Label Filter**: Click on any label to quickly filter addresses with the same label.
+* **Keyword Search**: Supports fuzzy search by address, label, or remarks.
+
+If multiple private label are included, click the icon ![](../.gitbook/assets/image.png) to view all.
+
+<figure><img src="../.gitbook/assets/收藏5.png" alt=""><figcaption></figcaption></figure>
 
 ### **2.2. Add Favorite Address**
 
@@ -47,21 +51,21 @@ By assigning multiple private tags and adding remarks, users can efficiently man
 * **Address (Required)**:\
   Must be a valid on-chain address.\
   Each user can favorite up to 30 unique addresses. Duplicate entries are not allowed.
-* **Private Tags (Optional)**:\
-  Up to 5 tags per address, each no more than 50 characters.
+* **Private Label (Optional)**:\
+  Up to 5 label per address, each no more than 50 characters.
 * **Remarks (Optional)**:\
   Up to 100 characters; multi-line input supported.
 
 ### **2.3. Edit and Remove from Favorites**
 
-* **Edit**: Click the **Edit** button in the Operations column to update private tags or remarks, then save changes.
+* **Edit**: Click the **Edit** button in the Operations column to update private label or remarks, then save changes.
 * **Remove from Favorites**: Click the **Remove from Favorites** button to delete the entry from your list (confirmation required).
 
 ### **2.4. Risk Screening Page Integration**
 
 <figure><img src="../.gitbook/assets/收藏4.png" alt=""><figcaption></figcaption></figure>
 
-* **Tag Display**: If the address has been favorited and contains private tags, those tags will be displayed directly on the **Risk Screening** page.
+* **Label Display**: If the address has been favorited and contains private label, those label will be displayed directly on the **Risk Screening** page.
 * **Remarks Tooltip**: Hover over the remark icon to display the full remark content (only shown when remarks are present).
 
 

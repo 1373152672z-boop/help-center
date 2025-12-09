@@ -84,7 +84,7 @@ You can use the Trustformer KYT tool to investigate the risks associated with th
 
 For addresses with high TCR scores, the details page includes the public chain information, entity labels, Trustformer TCR score, and insights based on historical transactions and graph relationships. Trustformer KYT determines the address to have no associated risks.
 
-<figure><img src=".gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### **2. Transaction Risk Investigation Details**
 

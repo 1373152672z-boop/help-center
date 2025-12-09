@@ -72,7 +72,7 @@ You can click on an alert record to navigate to the corresponding address/transa
 
 <figure><img src="../.gitbook/assets/openAPI调用记录1.png" alt=""><figcaption></figcaption></figure>
 
-If multiple risk types are included, click the icon ![](../.gitbook/assets/image.png) to view all.
+If multiple risk types are included, click the icon ![](<../.gitbook/assets/image (1).png>) to view all.
 
 <figure><img src="../.gitbook/assets/openAPI调用记录2.png" alt=""><figcaption></figcaption></figure>
 

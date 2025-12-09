@@ -8,7 +8,7 @@
 
 #### 1. 收藏地址列表
 
-<figure><img src="../.gitbook/assets/image (116).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/收藏1.png" alt=""><figcaption></figcaption></figure>
 
 **字段与操作详解**
 
@@ -29,11 +29,11 @@
 
 **入口1**：风险筛查页面地址右侧「收藏」按钮
 
-<figure><img src="../.gitbook/assets/image (114).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/收藏2.png" alt=""><figcaption></figcaption></figure>
 
-**入口2**：我的收藏地址页面顶部「+ 添加地址」按钮。
+**入口2**：我的收藏地址页面顶部「添加地址」按钮。
 
-<figure><img src="../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/收藏3.png" alt=""><figcaption></figcaption></figure>
 
 **表单字段**
 
@@ -51,7 +51,7 @@
 
 #### 4. 风险筛查页面联动
 
-<figure><img src="../.gitbook/assets/image (115).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/收藏4.png" alt=""><figcaption></figcaption></figure>
 
 * **标签展示**：若地址已收藏且包含私有标签，页面直接显示私有标签
 * **备注提示**：鼠标悬停备注图标显示完整信息（仅当备注非空时展示）

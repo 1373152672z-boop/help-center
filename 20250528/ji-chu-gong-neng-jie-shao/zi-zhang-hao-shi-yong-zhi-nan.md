@@ -8,15 +8,13 @@
 
 #### （一）用户帐号详情页面
 
-在用户帐号详情页面，若当前帐号为企业版，将新增“子帐号管理”入口。\
-
+在用户帐号详情页面，若当前帐号为企业版，将新增“子帐号管理”入口。<br>
 
 <figure><img src="../.gitbook/assets/20250527-174740.jpeg" alt=""><figcaption></figcaption></figure>
 
 #### （二）右上角菜单页
 
-在右上角菜单页，企业版帐号会看到新增的“子帐号管理”菜单。\
-
+在右上角菜单页，企业版帐号会看到新增的“子帐号管理”菜单。<br>
 
 <figure><img src="../.gitbook/assets/image (101).png" alt=""><figcaption></figcaption></figure>
 
@@ -26,8 +24,7 @@
 
 #### （一）创建子帐号
 
-1.  **操作入口**：在子帐号管理页面，点击按钮进入创建子帐号弹窗。\
-
+1.  **操作入口**：在子帐号管理页面，点击按钮进入创建子帐号弹窗。<br>
 
     <figure><img src="../.gitbook/assets/image (106).png" alt=""><figcaption></figcaption></figure>
 

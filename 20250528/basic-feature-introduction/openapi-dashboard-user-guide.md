@@ -70,6 +70,10 @@ At the bottom of the dashboard, a real-time scrolling list updates every 3 secon
 
 You can click on an alert record to navigate to the corresponding address/transaction detail page for more information.
 
-<figure><img src="../.gitbook/assets/image (108).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/openAPI调用记录1.png" alt=""><figcaption></figcaption></figure>
+
+If multiple risk types are included, click the icon ![](../.gitbook/assets/image.png) to view all.
+
+<figure><img src="../.gitbook/assets/openAPI调用记录2.png" alt=""><figcaption></figcaption></figure>
 
 We hope this guide helps you successfully use the **OPENAPI Dashboard** feature in Trustformer KYT. If you have any questions or suggestions, please feel free to contact our customer support team.

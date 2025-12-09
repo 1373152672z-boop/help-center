@@ -4,17 +4,9 @@
 
 &#x20;       用户可对关注度高的钱包地址进行收藏，方便以后进行风险检测。可以通过设置多个私有标签，填写备注信息，实现收藏地址的高效管理。
 
-### 二、快速入门
+### 二、功能说明
 
-#### 导航入口
-
-**主导航菜单**：系统左侧导航栏新增「收藏地址」菜单<br>
-
-<figure><img src="../.gitbook/assets/image (110).png" alt=""><figcaption></figcaption></figure>
-
-### 三、详细功能说明
-
-#### 1. 收藏地址页面
+#### 1. 收藏地址列表
 
 <figure><img src="../.gitbook/assets/image (116).png" alt=""><figcaption></figcaption></figure>
 

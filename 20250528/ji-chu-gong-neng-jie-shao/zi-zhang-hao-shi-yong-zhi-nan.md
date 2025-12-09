@@ -8,34 +8,30 @@
 
 #### （一）用户帐号详情页面
 
-在用户帐号详情页面，若当前帐号为企业版，将新增“子帐号管理”入口。<br>
+在用户帐号详情页面，若当前帐号为企业版，将新增“子帐号管理”入口。
 
-<figure><img src="../.gitbook/assets/20250527-174740.jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/子账号1 (1).png" alt=""><figcaption></figcaption></figure>
 
 #### （二）右上角菜单页
 
-在右上角菜单页，企业版帐号会看到新增的“子帐号管理”菜单。<br>
-
-<figure><img src="../.gitbook/assets/image (101).png" alt=""><figcaption></figcaption></figure>
-
-
+在右上角菜单页，企业版帐号会看到新增的“子帐号管理”菜单。\
+![](../.gitbook/assets/子账号2.png)
 
 ### 三、创建与编辑子帐号
 
 #### （一）创建子帐号
 
-1.  **操作入口**：在子帐号管理页面，点击按钮进入创建子帐号弹窗。<br>
+1. **操作入口**：在子帐号管理页面，点击按钮进入创建子帐号弹窗。
 
-    <figure><img src="../.gitbook/assets/image (106).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/子账号3 (1).png" alt=""><figcaption></figcaption></figure>
 
-    <figure><img src="../.gitbook/assets/image (103).png" alt=""><figcaption></figcaption></figure>
-2. **弹窗内容**：
+1. **弹窗内容**：
    * **用户名**：输入子帐号的用户名。
    * **权限**：通过下拉框选择子帐号的菜单权限，权限下拉框获取主帐号用户的权限菜单。
    * **手机号**：输入子帐号的联系电话，后端会验证该手机号的唯一性，不能有重复值。
    * **邮箱**：输入子帐号的注册邮箱，后端会验证该邮箱的唯一性，不能有重复值。
    * **备注**：选填项，限制最多 50 个字符，可对子帐号进行简要说明。
-3. **提交创建**：填写完信息后，点击弹窗中的“确定”按钮，系统将自动生成密码并发送至子帐号邮箱，同时完成子帐号创建。
+2. **提交创建**：填写完信息后，点击弹窗中的“确定”按钮，系统将自动生成密码并发送至子帐号邮箱，同时完成子帐号创建。
 
 #### （二）编辑子帐号
 
@@ -45,7 +41,7 @@
 
 ### 四、子帐号状态管理
 
-<figure><img src="../.gitbook/assets/image (10) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/子账号4 (1).png" alt=""><figcaption></figcaption></figure>
 
 #### （一）启用/停用子帐号
 
@@ -61,6 +57,6 @@
 
 * 子帐号登录，在用户详情界面，用户名右侧会标识子帐号 icon 和文案。
 
-<figure><img src="../.gitbook/assets/image (11) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/子账号5.png" alt=""><figcaption></figcaption></figure>
 
 &#x20;       希望本手册能帮助您顺利使用Trustformer KYT的“子账号”功能。如有任何疑问或建议，请随时联系我们的客服人员。

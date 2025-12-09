@@ -85,15 +85,13 @@ On the **\[Address Monitoring]** page you can view all triggered records (transa
 **Filtering:**\
 Support filtering by time, address, chain, and currency.
 
+<figure><img src="../.gitbook/assets/地址监控4 (1).png" alt=""><figcaption></figcaption></figure>
+
 #### 2.5 Notes / Important Points
 
 * Each user may add up to 20 monitored addresses.
 * The system does not currently support monitoring contract addresses.
 * Email alerts are the default notification method; you may add up to 5 additional email addresses.
 * If amount or quantity conditions are left blank, the system treats them as unrestricted (i.e., full monitoring).
-
-<figure><img src="../.gitbook/assets/地址监控4.png" alt=""><figcaption></figcaption></figure>
-
-
 
 We hope this guide helps you successfully use the **Address Monitoring** feature in Trustformer KYT. If you have any questions or suggestions, please feel free to contact our customer support team.

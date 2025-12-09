@@ -77,7 +77,7 @@
 * 关联代币
 * 合约累计交易次数
 
-<figure><img src=".gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 **g. Bitcoin 特殊场景支持**：
 

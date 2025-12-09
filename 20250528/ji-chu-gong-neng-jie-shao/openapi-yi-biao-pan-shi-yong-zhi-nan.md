@@ -74,6 +74,10 @@ OPENAPI 仪表盘仪表盘具备以下核心功能：
 
 您可以通过点击告警记录，跳转至地址/交易详情页，查看更详细的信息。
 
-<figure><img src="../.gitbook/assets/image (123).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/openAPI调用记录1.png" alt=""><figcaption></figcaption></figure>
+
+若包含多个风险类型，可点击图标![](../.gitbook/assets/image.png)查看所有。
+
+<figure><img src="../.gitbook/assets/openAPI调用记录2.png" alt=""><figcaption></figcaption></figure>
 
 &#x20;       希望本手册能帮助您顺利使用Trustformer KYT的“ 仪表盘”功能。希望本手册能帮助您更好地利用仪表盘进行数据分析和决策支持。如有任何疑问或建议，请随时联系我们的客服人员。

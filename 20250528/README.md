@@ -177,6 +177,10 @@ b. **Transaction List Display**
 
 * Shows transaction details that match filter conditions, including time, sender/receiver, token type and amount, transaction hash, etc
 
+**Bitcoin-Specific Support**
+
+<figure><img src=".gitbook/assets/风险筛查13.png" alt=""><figcaption></figcaption></figure>
+
 **3.2.4 Report Generation**
 
 <figure><img src=".gitbook/assets/风险筛查11.png" alt=""><figcaption></figcaption></figure>

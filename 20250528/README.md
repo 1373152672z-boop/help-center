@@ -15,7 +15,7 @@
 
 ### 3.1 默认页面
 
-<figure><img src=".gitbook/assets/image (84).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查1.png" alt=""><figcaption></figcaption></figure>
 
 **页面结构：**
 

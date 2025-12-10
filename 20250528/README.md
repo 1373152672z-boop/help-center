@@ -117,20 +117,20 @@
 * **“Linked” 风险标识**
   * 若对象与黑名单账户存在间接或直接关联，标注“linked”标签
 
-**c. 风险标签区**
+**c. 风险标签**
 
 * 点击【More >】查看对象的所有风险标签，包括等级、类型、路径等信息维度
 
-**d. 风险概览与来源说明**
+**d. 风险来源**
 
 * 汇总风险信息
 * 支持生成 PDF 格式的《风险筛查报告》：点击【Generate Risk Screening Report】即可生成
 
-**e. 代币转账记录**
+**e. 代币转账**
 
 * 若对象为交易类型，展示该交易中的代币流转信息，点击【Explore More >】查看更多
 
-**f. 关联风险链条**
+**f. 关联风险**
 
 * 显示对象与黑名单实体的所有直接或间接联系路径
 * 仅在对象存在黑名单关联交易时展示
@@ -167,7 +167,7 @@
 
 3.2.3.3 历史交易记录
 
-<figure><img src=".gitbook/assets/风险筛查9 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查9 (2).png" alt=""><figcaption></figcaption></figure>
 
 **a. 交易分类切换**
 
@@ -176,6 +176,10 @@
 **b. 交易列表展示**
 
 * 显示符合筛选条件的交易详情：包括时间、发送/接收地址、交易币种及数量、交易哈希等
+
+**Bitcoin 特殊场景支持**
+
+<figure><img src=".gitbook/assets/风险筛查13.png" alt=""><figcaption></figcaption></figure>
 
 #### 3.2.4 生成报告
 

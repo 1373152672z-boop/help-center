@@ -14,31 +14,20 @@
 
 ## 3. 功能说明 <a href="#id-3.-gong-neng-shuo-ming" id="id-3.-gong-neng-shuo-ming"></a>
 
-### 3.1 顶部搜 <a href="#id-3.1-ding-bu-sou-suo-kuang" id="id-3.1-ding-bu-sou-suo-kuang"></a>
+### 3.1 图谱分析
 
-<figure><img src=".gitbook/assets/image (44).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/资金追踪1.png" alt=""><figcaption></figcaption></figure>
 
-A. 展示目前支持资金追踪的链。
+* 展示目前支持资金追踪的链。
+* 搜索框：将被追踪对象输入搜索框，点击右侧【Track】开始资金追踪。目前支持以普通地址、合约地址、交易作为起点的追踪。
+* **图谱工具栏：**&#x652F;持全屏、放大、缩小、复位还原、下载图片。
+* **图例说明：**&#x7528;于说明图谱中不同样式节点或线所代表的含义。
 
-B. 搜索框。将被追踪对象输入搜索框，点击右侧【Track】开始资金追踪。目前支持以普通地址、合约地址、交易作为起点的追踪。
+### 3.2 资金追踪工作区 <a href="#id-3.4-zi-jin-zhui-zong-gong-zuo-qu" id="id-3.4-zi-jin-zhui-zong-gong-zuo-qu"></a>
 
-### 3.2 图谱工具区 <a href="#id-3.2-tu-pu-gong-ju-qu" id="id-3.2-tu-pu-gong-ju-qu"></a>
+#### **3.2.1 Bitcoin**
 
-<figure><img src=".gitbook/assets/image (43).png" alt=""><figcaption></figcaption></figure>
 
-支持全屏、放大、缩小、复位还原、下载图片。
-
-### 3.3 图例 <a href="#id-3.3-tu-li" id="id-3.3-tu-li"></a>
-
-<figure><img src=".gitbook/assets/image (45).png" alt=""><figcaption></figcaption></figure>
-
-用于说明图谱中不同样式节点或线所代表的含义。
-
-### 3.4 资金追踪工作区 <a href="#id-3.4-zi-jin-zhui-zong-gong-zuo-qu" id="id-3.4-zi-jin-zhui-zong-gong-zuo-qu"></a>
-
-#### **3.4.1 Bitcoin**
-
-<figure><img src="https://help.trustformer.ai/~gitbook/image?url=https%3A%2F%2F3247884845-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FOTowSu5T85KEE2PPcNqt%252Fuploads%252Fvch8UmNuIlo4MbHmfi9C%252F%25E5%259B%25BE%25E7%2589%25874.png%3Falt%3Dmedia%26token%3Dce624a9a-d241-4fc3-8893-a8c855845331&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=bfbd9ac7&#x26;sv=1" alt=""><figcaption></figcaption></figure>
 
 A. 地址节点，点击任意地址节点，唤起右侧地址详情展示区。任意节点可拖动，自由排版。
 
@@ -76,7 +65,7 @@ B. 地址类型，支持：地址、合约、交易所、黑名单。
 
 C. 该地址归属的Bitcoin钱包，点击查看钱包详情。
 
-<figure><img src="https://help.trustformer.ai/~gitbook/image?url=https%3A%2F%2F3247884845-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FOTowSu5T85KEE2PPcNqt%252Fuploads%252Fd5xpykoHshf6uosamFV1%252F%25E5%259B%25BE%25E7%2589%25878.png%3Falt%3Dmedia%26token%3Dc7cd7775-688e-4638-99bc-a0c955072478&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=56c1f158&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+<div data-full-width="false"><figure><img src="https://help.trustformer.ai/~gitbook/image?url=https%3A%2F%2F3247884845-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FOTowSu5T85KEE2PPcNqt%252Fuploads%252Fd5xpykoHshf6uosamFV1%252F%25E5%259B%25BE%25E7%2589%25878.png%3Falt%3Dmedia%26token%3Dc7cd7775-688e-4638-99bc-a0c955072478&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=56c1f158&#x26;sv=1" alt="" width="375"><figcaption></figcaption></figure></div>
 
 &#x20;   1\. 点击返回上一页。
 
@@ -164,7 +153,7 @@ B. 展示地址实体别名。
 
 C. 交易筛选功能入口。当两个地址间交易数量过多时，可通过筛选精确查找目标交易。
 
-<figure><img src="https://help.trustformer.ai/~gitbook/image?url=https%3A%2F%2F3247884845-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FOTowSu5T85KEE2PPcNqt%252Fuploads%252FUU5CgNGCEcjRxgYep1jp%252F%25E5%259B%25BE%25E7%2589%258714.png%3Falt%3Dmedia%26token%3Db07307bd-44d3-433d-bcd0-5f67ea072201&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=e8422e4f&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+<div data-with-frame="true"><figure><img src="https://help.trustformer.ai/~gitbook/image?url=https%3A%2F%2F3247884845-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FOTowSu5T85KEE2PPcNqt%252Fuploads%252FUU5CgNGCEcjRxgYep1jp%252F%25E5%259B%25BE%25E7%2589%258714.png%3Falt%3Dmedia%26token%3Db07307bd-44d3-433d-bcd0-5f67ea072201&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=e8422e4f&#x26;sv=1" alt="" width="375"><figcaption></figcaption></figure></div>
 
 1\. 点击返回上一页。
 

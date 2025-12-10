@@ -91,21 +91,19 @@ Displays different fields based on the type of object (Address / Contract / Tran
 
 #### **3.2.3 Detailed Information Modules**
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
-
 Consists of three submodules: **Trustformer Insight**, **Graph Analysis**, and **Transaction Details**
 
 **3.2.3.1 Trustformer Insight**
 
 **Good Credit**
 
-<figure><img src=".gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查7.png" alt=""><figcaption></figcaption></figure>
 
 * If the TCR score is above 600, the object is marked as having good credit
 
 **Risk Identified**
 
-<figure><img src=".gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查10.png" alt=""><figcaption></figcaption></figure>
 
 a. **TCR Score**
 
@@ -123,27 +121,27 @@ b. **Risk Types**
 * **“Linked” Risk Indicator**
   * If the object is directly or indirectly connected to a blacklisted entity, it is marked with a **\[Linked]** tag
 
-**c. Risk Label Section**&#x20;
+**c. Risk Label**&#x20;
 
-* Click **\[Explore More >]** to view all associated risk tags, including level, type, and transaction path
+* Click **\[More >]** to view all associated risk tags, including level, type, and transaction path
 
-**d.** **Risk Overview & Source Explanation**
+**d.** **Risk Summary**
 
 * Summarizes risk information
 * Allows export of a **Risk Screening Report** in PDF format via **\[Generate Risk Screening Report]**
 
-**e. Token Transfer Records**
+**e. Token Transfers**
 
 * For transactions, displays token flow details. Click **\[Explore More >]** for additional info
 
-**f.** **Linked Risk Chains**
+**f.** **Linked Risk**
 
 * Visualizes all direct or indirect links between the object and blacklisted entities
 * Only displayed when relevant connections exist
 
 **3.2.3.2 Graph Analysis**
 
-<figure><img src=".gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查8.png" alt=""><figcaption></figcaption></figure>
 
 a. **Transaction Count Settings**
 
@@ -169,7 +167,7 @@ e. **Jump to Fund Tracking**
 
 **3.2.3.3 Historical Transaction Records**
 
-<figure><img src=".gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查9.png" alt=""><figcaption></figcaption></figure>
 
 a. **Transaction Type Switching**
 
@@ -181,12 +179,12 @@ b. **Transaction List Display**
 
 **3.2.4 Report Generation**
 
-<figure><img src=".gitbook/assets/image (14).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查11.png" alt=""><figcaption></figcaption></figure>
 
 * Click **\[Generate Report]** to produce a PDF-format Risk Screening Report based on the selected object and blockchain
 * All generated reports can be downloaded and managed under **\[Personal] > \[Export Download]**
 
-<figure><img src=".gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查12.png" alt=""><figcaption></figcaption></figure>
 
 For further details on modules such as Fund Tracking, Blacklist Appeal, and Transaction Graphs, please refer to other sections of the **Trustformer KYT User Manual**.
 

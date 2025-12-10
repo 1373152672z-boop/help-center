@@ -32,7 +32,7 @@
 
 #### 3.2.1 搜索与链切换区域
 
-<figure><img src=".gitbook/assets/screenshot-20250701-162950.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查2.png" alt=""><figcaption></figcaption></figure>
 
 **a. 搜索框**：\
 &#x20;     允许用户快速修改被检测对象，无需返回首页
@@ -42,11 +42,7 @@
 
 #### 3.2.2 基础信息展示区
 
-<figure><img src=".gitbook/assets/screenshot-20250701-162643 (1) (1).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src=".gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src=".gitbook/assets/screenshot-20250701-164026.png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查3 (2).png" alt=""><figcaption></figcaption></figure>
 
 根据检测对象的类型（地址 / 合约 / 交易）展示不同字段：
 
@@ -61,23 +57,29 @@
 * 关系标签（如属于某组织、与特定实体有关联）
 * 点击【More >】查看所有标签
 
-**d. 交易信息（适用于交易类对象）**：
-
-* 发送方、接收方地址
-* 主链币交易数量、交易时间
+**d. 黑名单状态：**&#x663E;示当前地址是否被列入黑名单。
 
 **e. 地址资产概况（适用于地址类对象）**：
 
 * 当前资产余额（含主链币、稳定币）
 * 历史交易次数、首次交易时间、最近交易时间
 
-**f. 合约信息（适用于合约类对象）**：
+<figure><img src=".gitbook/assets/风险筛查4.png" alt=""><figcaption></figcaption></figure>
+
+**交易信息（适用于交易类对象）**：
+
+* 发送方、接收方地址
+* 主链币交易数量、交易时间
+
+<figure><img src=".gitbook/assets/风险筛查5 (1).png" alt=""><figcaption></figcaption></figure>
+
+**合约信息（适用于合约类对象）**：
 
 * 创建合约的地址与对应交易哈希
 * 关联代币
 * 合约累计交易次数
 
-<figure><img src=".gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查6.png" alt=""><figcaption></figcaption></figure>
 
 **g. Bitcoin 特殊场景支持**：
 

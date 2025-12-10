@@ -15,7 +15,7 @@
 
 ### **3.1 Default Page**
 
-<figure><img src=".gitbook/assets/image (4) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查1.png" alt=""><figcaption></figcaption></figure>
 
 **Page Structure**
 
@@ -32,7 +32,7 @@
 
 #### **3.2.1 Search & Chain Switching Area**
 
-<figure><img src=".gitbook/assets/image (1) (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查2.png" alt=""><figcaption></figcaption></figure>
 
 **a. Search Box**:
 
@@ -44,7 +44,7 @@
 
 #### **3.2.2 Basic Information Section**
 
-<figure><img src=".gitbook/assets/image (2) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查3.png" alt=""><figcaption></figcaption></figure>
 
 Displays different fields based on the type of object (Address / Contract / Transaction):
 
@@ -59,27 +59,35 @@ Displays different fields based on the type of object (Address / Contract / Tran
 * Relationship tags (e.g., linked to specific organizations or entities)
 * Click **\[More >]** to view all labels
 
-**d. Transaction Details** (for transaction objects):
-
-* Sender and recipient addresses
-* Native token amount and transaction time
+**d. Blacklist Status**: Indicates whether the current address is listed on the blacklist.
 
 **e. Address Asset Overview** (for address objects):
 
 * Current balance (including native tokens and stablecoins)
 * Historical transaction count, first transaction time, latest transaction time
 
-**f. Contract Information** (for contract objects):
+<figure><img src=".gitbook/assets/风险筛查4.png" alt=""><figcaption></figcaption></figure>
+
+**Transaction Details** (for transaction objects):
+
+* Sender and recipient addresses
+* Native token amount and transaction time
+
+<figure><img src=".gitbook/assets/风险筛查6.png" alt=""><figcaption></figcaption></figure>
+
+**Bitcoin-Specific Support**:
+
+* If multiple input/output addresses exist, click **\[**![](<.gitbook/assets/image (5) (1).png>)**]** to view full address details
+
+<figure><img src=".gitbook/assets/风险筛查5.png" alt=""><figcaption></figcaption></figure>
+
+**Contract Information** (for contract objects):
 
 * Creator address and corresponding transaction hash
 * Associated tokens
 * Total number of contract transactions
 
-<figure><img src=".gitbook/assets/image (4) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
-**g. Bitcoin-Specific Support**:
-
-* If multiple input/output addresses exist, click **\[**![](<.gitbook/assets/image (5) (1).png>)**]** to view full address details
 
 #### **3.2.3 Detailed Information Modules**
 

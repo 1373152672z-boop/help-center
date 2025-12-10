@@ -71,6 +71,12 @@
 * 发送方、接收方地址
 * 主链币交易数量、交易时间
 
+<figure><img src=".gitbook/assets/风险筛查6.png" alt=""><figcaption></figcaption></figure>
+
+**Bitcoin 特殊场景支持**：
+
+* 若交易存在多个输入/输出地址，点击【![](<.gitbook/assets/screenshot-20240726-111503 (6).png>)】可查看全部地址明细
+
 <figure><img src=".gitbook/assets/风险筛查5 (1).png" alt=""><figcaption></figcaption></figure>
 
 **合约信息（适用于合约类对象）**：
@@ -78,12 +84,6 @@
 * 创建合约的地址与对应交易哈希
 * 关联代币
 * 合约累计交易次数
-
-<figure><img src=".gitbook/assets/风险筛查6.png" alt=""><figcaption></figcaption></figure>
-
-**g. Bitcoin 特殊场景支持**：
-
-* 若交易存在多个输入/输出地址，点击【![](<.gitbook/assets/screenshot-20240726-111503 (6).png>)】可查看全部地址明细
 
 #### 3.2.3 详细信息模块
 

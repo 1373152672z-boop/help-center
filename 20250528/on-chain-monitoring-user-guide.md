@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # On-Chain Monitoring User Guide
 
 ## 1、Website <a href="#id-1-wang-zhi" id="id-1-wang-zhi"></a>

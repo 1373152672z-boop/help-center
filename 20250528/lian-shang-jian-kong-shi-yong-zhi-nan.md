@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # 链上监控使用指南
 
 ## 1、网址 <a href="#id-1-wang-zhi" id="id-1-wang-zhi"></a>

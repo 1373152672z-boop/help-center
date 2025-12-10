@@ -87,23 +87,19 @@
 
 #### 3.2.3 详细信息模块
 
-<figure><img src=".gitbook/assets/screenshot-20250701-162643.png" alt=""><figcaption></figcaption></figure>
-
 分为三个子模块，分别提供不同维度的Trustformer 洞察、图谱分析、交易详情:
 
 3.2.3.1 Trustformer洞察
 
 信用良好
 
-<figure><img src=".gitbook/assets/image (2) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
-
-
+<figure><img src=".gitbook/assets/风险筛查7.png" alt=""><figcaption></figcaption></figure>
 
 * TCR评分高于600分，Trustformer洞察结果展示信用良好
 
 有风险
 
-<figure><img src=".gitbook/assets/screenshot-20250701-172057 (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查10 (1).png" alt=""><figcaption></figcaption></figure>
 
 **a. TCR评分**
 
@@ -123,7 +119,7 @@
 
 **c. 风险标签区**
 
-* 点击【Explore More >】查看对象的所有风险标签，包括等级、类型、路径等信息维度
+* 点击【More >】查看对象的所有风险标签，包括等级、类型、路径等信息维度
 
 **d. 风险概览与来源说明**
 
@@ -143,7 +139,7 @@
 
 3.2.3.2 图谱分析
 
-<figure><img src=".gitbook/assets/image (34).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查8.png" alt=""><figcaption></figcaption></figure>
 
 **a. 交易数量设置**
 
@@ -171,7 +167,7 @@
 
 3.2.3.3 历史交易记录
 
-<figure><img src=".gitbook/assets/image (107).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查9 (1).png" alt=""><figcaption></figcaption></figure>
 
 **a. 交易分类切换**
 
@@ -183,12 +179,12 @@
 
 #### 3.2.4 生成报告
 
-<figure><img src=".gitbook/assets/screenshot-20250701-162643 (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查11.png" alt=""><figcaption></figcaption></figure>
 
 * 点击【Generate Report】，系统将基于当前筛查对象和选定链生成风险筛查报告（PDF 格式）
 * 所有已生成的报告可前往【Personal】 > 【Export Download】页面集中下载与管理
 
-<figure><img src=".gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/风险筛查12.png" alt=""><figcaption></figcaption></figure>
 
 &#x20;       如需了解更多功能模块说明，例如资金追踪、黑名单申诉、交易图谱等，请参阅《Trustformer KYT 用户手册》其他章节。
 

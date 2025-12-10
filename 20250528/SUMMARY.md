@@ -3,7 +3,7 @@
 * [Guide to Risk Screening Usage](README.md)
   * [Trustformer Insights: Explanation of Risk Tags and Risk Sources](guide-to-risk-screening-usage/trustformer-insights-explanation-of-risk-tags-and-risk-sources.md)
 * [Tracker User Guide](tracker-user-guide.md)
-* [On-Chain Monitoring User Guide](on-chain-monitoring-user-guide.md)
+* [Chain Monitoring User Guide](chain-monitoring-user-guide.md)
 * [Trustformer KYT User Guide](trustformer-kyt-user-guide.md)
 
 ## Basic Feature Introduction

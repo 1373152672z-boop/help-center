@@ -24,13 +24,13 @@ Analyze wallet creation details, transaction activities, and their chain connect
 
 Before receiving payments in cryptocurrency, obtain the sender’s wallet address. Use **Trustformer KYT Desk** to investigate the counterpart. Access the platform at [https://kyt.trustformer.info/](https://kyt.trustformer.info/)
 
-<figure><img src=".gitbook/assets/image (26).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册1.png" alt=""><figcaption></figcaption></figure>
 
 **Steps:**
 
 1.1 **Log in to Trustformer KYT Desk**
 
-<figure><img src=".gitbook/assets/image (85).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册2.png" alt=""><figcaption></figcaption></figure>
 
 * Visit the **Risk Screening** page.
 * Input wallet addresses, transaction hashes, or contract addresses for risk checks.
@@ -64,7 +64,7 @@ You can use the Trustformer KYT tool to investigate the risks associated with th
   This section provides the main results of risk modeling analysis conducted by the Trustformer KYT algorithm. It includes the TCR score, risk types, risk tags, contributing factors, and sources of risk. Additionally, it offers insights into the wallet address's current activity status and macro-level behavioral patterns.\
   Example details include the active main chain, address tags, entity information, balance, last active time, transaction activities, and the wallet’s age.
 
-<figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册3.png" alt=""><figcaption></figcaption></figure>
 
 * **Risk Investigation Focus**:\
   Key aspects to review include the Trustformer TCR score, its contributing factors, and risk sources. A TCR score below 200 indicates a high-risk wallet address.
@@ -84,7 +84,7 @@ You can use the Trustformer KYT tool to investigate the risks associated with th
 
 For addresses with high TCR scores, the details page includes the public chain information, entity labels, Trustformer TCR score, and insights based on historical transactions and graph relationships. Trustformer KYT determines the address to have no associated risks.
 
-<figure><img src=".gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册4.png" alt=""><figcaption></figcaption></figure>
 
 ### **2. Transaction Risk Investigation Details**
 
@@ -92,13 +92,13 @@ For addresses with high TCR scores, the details page includes the public chain i
 
 The details page displays elements such as the main blockchain, transaction labels, TCR scores, risk types, risk tags, sources, contributing factors, and transmission pathways.
 
-<figure><img src=".gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册5.png" alt=""><figcaption></figcaption></figure>
 
 **2.2 Non-Risky Transactions**
 
 The page includes the main blockchain, significant addresses involved, behavior-related tags, Trustformer scores, risk scan results, and transaction summaries.
 
-<figure><img src=".gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册6.png" alt=""><figcaption></figcaption></figure>
 
 ### **3. Smart Contract Investigation**
 
@@ -106,27 +106,23 @@ The page includes the main blockchain, significant addresses involved, behavior-
 
 The contract details page includes factors such as the chain, contract details, behavior attributes, TCR score, risk types, tags, sources, and nodes.
 
-<figure><img src=".gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册7.png" alt=""><figcaption></figcaption></figure>
 
 **3.2 Non-Risky Smart Contract Details**
 
-The page displays the chain, entity labels, contract identifiers, TCR scores, and a risk-free evaluation based on historical transactions and graph relationships.
+<figure><img src=".gitbook/assets/手册8.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+### **4. Transaction**
 
-### **4. Historical Transaction Details**
+View transaction for addresses, contracts, and transactions. The tool supports transactions involving main chain coins, token transfers, and internal contract transfers. Searches can be conducted by sender or receiver.
 
-View transaction histories for addresses, contracts, and transactions. The tool supports transactions involving main chain coins, token transfers, and internal contract transfers. Searches can be conducted by sender or receiver.
-
-<figure><img src=".gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册9.png" alt=""><figcaption></figcaption></figure>
 
 ### **5. Node-Based Transaction Graph Analysis**
 
 The “Graph Analysis” tag on the details page visualizes transaction graph relationships, enabling users to track fund flows based on nodes. It also supports tracing fund aggregation and flow directions.
 
-<figure><img src="https://help.trustformer.ai/~gitbook/image?url=https%3A%2F%2F3247884845-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FOTowSu5T85KEE2PPcNqt%252Fuploads%252F0wTLShxqH7lrpAQLgdHy%252F5.4.jpg%3Falt%3Dmedia%26token%3De9b9619a-445e-49da-af84-79dd74a76ca8&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=c3d17039&#x26;sv=1" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="https://help.trustformer.ai/~gitbook/image?url=https%3A%2F%2F3247884845-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FOTowSu5T85KEE2PPcNqt%252Fuploads%252F0Z5o5C18b7MlvVvDJmuV%252F12.png%3Falt%3Dmedia%26token%3Dcffdbceb-015d-43b2-a2f1-313d6425cd21&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=23f2fefa&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册10.png" alt=""><figcaption></figcaption></figure>
 
 ### III.**About Us**
 

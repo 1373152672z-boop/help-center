@@ -24,7 +24,7 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 加密交易收款前，可以**提前跟交易对手获得付款钱包地址**，拿到付款钱包地址后，可以通过Trustformer KYT Desk对交易对手进行调查，访问 [https://kyt.trustformer.info/](https://kyt.trustformer.info/)
 
-<figure><img src=".gitbook/assets/image (23).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册1.png" alt=""><figcaption></figcaption></figure>
 
 步骤如下：
 
@@ -32,7 +32,7 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 访问系统的Risk Screening页面，在这里可以输入钱包地址、交易哈希、或者项目合约地址进行查询
 
-<figure><img src=".gitbook/assets/image (82).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册2.png" alt=""><figcaption></figcaption></figure>
 
 目前数据覆盖Bitcoin、Ethereum、Binance Smart Chain、TRON、POLYGON等主链上的地址、交易和智能合约，支持BTC、ETH、BNB、TRX、MATIC、USDT、USDC等代币。
 
@@ -56,7 +56,7 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 （2）在Trustformer Insight，提供Trustformer KYT算法进行风险建模分析的主要信息，包括TCR信用分值、风险类型、风险标签、风险构成要素和风险来源，而且提供风险钱包地址的截止目前活动状态和宏观行为活动分析
 
-<figure><img src=".gitbook/assets/image (5) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册3.png" alt=""><figcaption></figcaption></figure>
 
 以上图示例，insight模块主要包含了地址活跃的主链、地址标签、实体信息、余额、最后活跃时间、最后活动了交易行为事件信息等
 
@@ -77,7 +77,7 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 **1.2.2 信用风险评分较高的地址详情页**
 
-<figure><img src=".gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册4 (1).png" alt=""><figcaption></figcaption></figure>
 
 如图示例，主要包含主链公网信息、地址的实体标签、Trustformer TCR Score，Trustformer insight。基于历史交易行为和交易图谱关系，Trustformer KYT判断该地址信用评分较高，暂无相关风险。
 
@@ -89,11 +89,11 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 显示了**交易的要素，主链、标签、**&#x4EA4;易的Trustformer TCR评分、风险类型、风险标签、风险来源、风险因素、风险传递关系
 
-<figure><img src=".gitbook/assets/screenshot-20250701-162643 (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册5.png" alt=""><figcaption></figcaption></figure>
 
 #### **2.2 无风险威胁的交易详情页**
 
-<figure><img src=".gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册6.png" alt=""><figcaption></figcaption></figure>
 
 以上图为例，页面包含主要交易发生的主链，重要的交易地址、行为相关和实体相关的标签，Trustformer score评分，风险威胁扫描结论，交易行为的概要。
 
@@ -103,25 +103,25 @@ Trustformer KYT可以帮助你筛查加密交易风险，自动执行 AML/CFT �
 
 合约详情页，包含**合约要素和智能合约运行的主链、合约详情要素、行为要素，还包含**合约的Trustformer TCR评分、风险类型、风险标签、风险来源、风险节点
 
-<figure><img src=".gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册7.png" alt=""><figcaption></figcaption></figure>
 
 #### **3.2 合约地址未检测出风险的详情页**
 
-<figure><img src=".gitbook/assets/image (11).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册8.png" alt=""><figcaption></figcaption></figure>
 
 以上图示例，页面包含了智能合约运行主链公网信息，合约的实体标签，合约标识，Trustformer TCR评分，通过历史交易行为信息、合约交易的图谱关系判断的，Trustformer KYT模型判断合约信用良好，通过风险威胁扫描，未发现该合约相关的历史交易和相关地址有直接或者间接风险
 
-### 4 历史交易详情信息 <a href="#id-4-li-shi-jiao-yi-huo-dong-xin-xi" id="id-4-li-shi-jiao-yi-huo-dong-xin-xi"></a>
+### 4 交易详情 <a href="#id-4-li-shi-jiao-yi-huo-dong-xin-xi" id="id-4-li-shi-jiao-yi-huo-dong-xin-xi"></a>
 
-支持查看地址、合约、交易的历史交易详情信息，支持主链币交易、代币转账、合约内部转账的链上交易信息，支持按发送方和接收方查询历史交易详情信息。
+支持查看地址、合约、交易的历史交易详情，支持主链币交易、代币转账、合约内部转账的链上交易信息，支持按发送方和接收方查询交易详情。
 
-<figure><img src=".gitbook/assets/image (109).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册9.png" alt=""><figcaption></figcaption></figure>
 
 ### 5 支持基于交易发生的节点，查看交易图谱关系 <a href="#id-5-zhi-chi-ji-yu-jiao-yi-fa-sheng-de-jie-dian-cha-kan-jiao-yi-tu-pu-guan-xi" id="id-5-zhi-chi-ji-yu-jiao-yi-fa-sheng-de-jie-dian-cha-kan-jiao-yi-tu-pu-guan-xi"></a>
 
 支持在详情页上“Graph Analysis”标签，可以看到交易图谱关系，并根据节点关系不断追踪资金流向。
 
-<figure><img src="https://help.trustformer.ai/~gitbook/image?url=https%3A%2F%2F3247884845-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FOTowSu5T85KEE2PPcNqt%252Fuploads%252F0wTLShxqH7lrpAQLgdHy%252F5.4.jpg%3Falt%3Dmedia%26token%3De9b9619a-445e-49da-af84-79dd74a76ca8&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=c3d17039&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/手册10.png" alt=""><figcaption></figcaption></figure>
 
 支持基于节点进行资金流向和资金归集追踪
 

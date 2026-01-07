@@ -76,7 +76,7 @@ OPENAPI 仪表盘仪表盘具备以下核心功能：
 
 <figure><img src="../.gitbook/assets/openAPI调用记录1.png" alt=""><figcaption></figcaption></figure>
 
-若包含多个风险类型，可点击图标 ![](<../.gitbook/assets/image (1) (1) (1).png>) 查看所有。
+若包含多个风险类型，可点击图标 ![](<../.gitbook/assets/image (1) (1) (1) (1).png>) 查看所有。
 
 <figure><img src="../.gitbook/assets/openAPI调用记录2.png" alt=""><figcaption></figcaption></figure>
 

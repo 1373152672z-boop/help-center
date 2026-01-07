@@ -107,7 +107,7 @@ DESK 仪表盘主要实现以下功能：
 
 #### 4.7 最新 10 条风险筛查记录
 
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
 模块以列表形式展示最近命中的 10 条风险筛查记录，并自动轮询更新（每 10 秒刷新一次）。
 

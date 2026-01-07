@@ -18,7 +18,7 @@
 1. **位置说明**：进入KYT官网，留意页面右侧浮层区域，您将看到新增的“黑名单举报”按钮。<br>
 2. **操作步骤**：点击该“黑名单举报”按钮，同样会弹出举报表单窗口，您可进行举报信息填写。
 
-<figure><img src="../.gitbook/assets/image (7) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 三、举报表单填写
 

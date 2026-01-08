@@ -72,9 +72,9 @@ DESK 仪表盘主要实现以下功能：
 
 #### 4.5 风险等级命中统计（饼图/堆叠柱状图）
 
-<div data-full-width="true"><figure><img src="../.gitbook/assets/image (135).png" alt="" width="563"><figcaption></figcaption></figure></div>
+<figure><img src="../.gitbook/assets/image (137).png" alt="" width="563"><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (134).png" alt="" width="563"><figcaption></figcaption></figure>
+<div data-full-width="true"><figure><img src="../.gitbook/assets/image (135).png" alt="" width="563"><figcaption></figcaption></figure></div>
 
 展示所选时间范围内统计命中风险的等级分布情况，支持以下风险等级：
 

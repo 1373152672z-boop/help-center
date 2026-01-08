@@ -32,7 +32,7 @@ By assigning multiple private label and adding remarks, users can efficiently ma
 * **Label Filter**: Click on any label to quickly filter addresses with the same label.
 * **Keyword Search**: Supports fuzzy search by address, label, or remarks.
 
-If multiple private label are included, click the icon ![](../.gitbook/assets/image.png) to view all.
+If multiple private label are included, click the icon ![](<../.gitbook/assets/image (9).png>) to view all.
 
 <figure><img src="../.gitbook/assets/收藏5.png" alt=""><figcaption></figcaption></figure>
 

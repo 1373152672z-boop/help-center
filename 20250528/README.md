@@ -77,7 +77,7 @@ Displays different fields based on the type of object (Address / Contract / Tran
 
 **Bitcoin-Specific Support**:
 
-* If multiple input/output addresses exist, click **\[**![](<.gitbook/assets/image (5) (1).png>)**]** to view full address details
+* If multiple input/output addresses exist, click **\[**![](<.gitbook/assets/image (5) (1) (1).png>)**]** to view full address details
 
 <figure><img src=".gitbook/assets/风险筛查5.png" alt=""><figcaption></figcaption></figure>
 

@@ -13,6 +13,6 @@
 * [Sub-Account User Guide](basic-feature-introduction/sub-account-user-guide.md)
 * [Favorite Addresses User Guide](basic-feature-introduction/favorite-addresses-user-guide.md)
 * [OPENAPI Dashboard User Guide](basic-feature-introduction/openapi-dashboard-user-guide.md)
-* [Address Monitoring — User Guide](basic-feature-introduction/address-monitoring-user-guide.md)
+* [Address Monitoring User Guide](basic-feature-introduction/address-monitoring-user-guide.md)
 * [DESK Dashboard User Guide](basic-feature-introduction/desk-dashboard-user-guide.md)
 * [Screening Record User Guide](basic-feature-introduction/screening-record-user-guide.md)

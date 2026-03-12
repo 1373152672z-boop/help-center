@@ -1,97 +1,165 @@
-# Address Monitoring — User Guide
+# Address Monitoring User Guide
 
-## 1. Overview
+## 1. Feature Overview
 
-The Address Monitoring feature tracks real-time transaction activity for specified on-chain addresses.\
-The system supports the Bitcoin and Ethereum public chains, and can monitor native chain coins as well as major stablecoins (USDT, USDC).\
-Users can customize monitoring conditions (transaction type, amount range, quantity range, etc.) and receive real-time alerts via email so they are notified immediately of fund movements for monitored addresses.
+The **Address Monitoring** feature is used to track real-time transaction activities of specified on-chain addresses.
 
-**Applicable to:**
+The system supports the **Bitcoin** and **Ethereum** blockchains and allows monitoring of native tokens as well as major stablecoins such as **USDT** and **USDC**.
 
-* Risk teams monitoring fund movements of key wallets
-* Compliance staff tracking suspicious address activity
-* Organizations or individuals monitoring their own asset wallets
+Users can customize monitoring conditions, including **transaction type, transaction amount range, and token quantity range**, and receive real-time email notifications. This enables users to promptly track fund movements of monitored addresses.
 
-## 2. Feature Details
+The system also supports **risk detection for monitored addresses**. When risk monitoring is enabled, the system will identify and record transactions that contain potential risks.
 
-#### 2.1 Address Monitoring List
+**Applicable scenarios:**
 
-Go to the left menu **\[Address Monitoring]** — the system will show the list of monitoring tasks you have created.
+* Risk control teams monitoring key wallet fund movements
+* Compliance teams tracking suspicious address activities
+* Enterprises or individuals monitoring their own asset wallets
 
-* Each user may add up to 20 addresses.
+***
 
-**List fields:**
+## 2. Feature Description
 
-* **Task ID:** Click to jump to the real-time activity page.
-* **Monitored Address:** Click to jump to the real-time activity page.
-* **Remarks**
-* **Monitored Chain:** (Bitcoin / Ethereum)
-* **Monitored Currency:** native coin, USDT, USDC (multi-select)
-* **Monitoring Type:** All / Incoming / Outgoing
-* **Amount Condition:** (if blank, no limit)
-* **Quantity Range:** (if blank, no limit)
-* **Creation Time**
-* **Notification Email**
-* **Status:** On / Off
+### 2.1 Address Monitoring List
 
-<figure><img src="../.gitbook/assets/地址监控1.png" alt=""><figcaption></figcaption></figure>
+Navigate to **Address Monitoring** in the left-side menu to view the list of created monitoring tasks.
 
-#### 2.2 Add a Monitored Address
+Each user can add **up to 20 monitoring addresses**.
 
-**Step 1 — Open the Add page**\
-Click **\[Add Monitoring]** to open the new task configuration screen.
+**Field descriptions:**
 
-**Step 2 — Set the monitored address**
+* Task ID – Click to navigate to the real-time activity page
+* Monitored Address – Click to navigate to the real-time activity page
+* Remark
+* Blockchain (Bitcoin / Ethereum)
+* Monitored Assets (native tokens, USDT, USDC – multiple selections allowed)
+* Monitoring Type (All / Incoming / Outgoing)
+* Amount Condition (no restriction if empty)
+* Quantity Range (no restriction if empty)
+* Creation Time
+* Notification Email
+* Status (Enabled / Disabled)
+* Risk Monitoring Status (indicates whether risk monitoring is enabled)
 
-* **Select chain:** Bitcoin or Ethereum only (single choice).
-* **Select currency:** native coin, USDT, USDC (multiple choices allowed).
-* **Enter target address:** (Note: contract addresses are not supported.)
-* **Enter remarks:** (optional)
+<figure><img src="../.gitbook/assets/image (113).png" alt=""><figcaption></figcaption></figure>
 
-**Step 3 — Configure monitoring conditions**
+## 2.2 Add a Monitoring Address
 
-* **Select monitoring type:** All / Incoming / Outgoing.
-* **(Optional)** Enter transaction amount range (USD, integers).
-* **(Optional)** Enter token quantity range (precision up to two decimal places).
+#### Step 1: Open the Creation Page
 
-**Step 4 — Set notification method**
+Click the **Add Monitoring** button to enter the task configuration page.
 
-* **Default notification email:** the system auto-fills the current user’s registered email.
-* **Custom notification emails:** you can add up to 5 additional email addresses.
+#### Step 2: Set the Monitoring Address
 
-<figure><img src="../.gitbook/assets/地址监控2.png" alt=""><figcaption></figcaption></figure>
+* Select Blockchain: Bitcoin or Ethereum (single selection)
+* Select Assets: Native token, USDT, USDC (multiple selections allowed)
+* Enter the target address (Note: Contract addresses are not supported.)
+* Add remarks (optional)
 
-#### 2.3 Edit or Delete a Monitoring Task
+#### Step 3: Configure Monitoring Conditions
 
-* **Edit task:** Click **\[Edit]** on the right side of a task to modify any field (chain, currency, conditions, emails, etc.).
-* **Delete task:** Click **\[Delete]** — the system will require a confirmation step to prevent accidental deletion.
+* Select Monitoring Type: All / Incoming / Outgoing
+* (Optional) Enter transaction amount range (USD, integer values)
+* (Optional) Enter token quantity range (up to two decimal places)
 
-<figure><img src="../.gitbook/assets/地址监控3.png" alt=""><figcaption></figcaption></figure>
+#### Step 4: Risk Event Monitoring
 
-#### 2.4 View Real-time Monitoring Activity
+**Monitor Address Risk Events (Toggle)**
 
-On the **\[Address Monitoring]** page you can view all triggered records (transaction activities). By default the page displays activity from all monitoring tasks; if you enter via a specific Task ID/monitor, only that address’s activity will be shown.
+* When a transaction that meets the monitoring conditions occurs, the system will simultaneously perform risk detection on the transaction.
 
-**Activity fields:**
+#### Step 5: Notification Settings
 
-* Transaction time
-* Triggering address (clickable — links to the Risk Screening module)
-* Transaction hash (clickable — links to the Risk Screening module)
-* Blockchain (main chain)
-* Currency / token
-* Transaction direction (Incoming / Outgoing)
-* Token amount
+* Default Notification Email: Automatically filled with the current user's registered email.
+* Custom Notification Emails: Up to **5 additional email addresses** can be added.
+* Each user can receive **up to 48 email notifications per day**.
 
-**Filtering:**\
-Support filtering by time, address, chain, and currency.
+<figure><img src="../.gitbook/assets/image (114).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/地址监控4 (1).png" alt=""><figcaption></figcaption></figure>
+## 2.3 Edit or Delete Monitoring Tasks
 
-#### 2.5 Notes / Important Points
+**Edit Task:**\
+Click **Edit** on the right side of the task to modify all fields (blockchain, assets, conditions, email addresses, etc.).
 
-* Each user may add up to 20 monitored addresses.
-* The system does not currently support monitoring contract addresses.
-* Email alerts are the default notification method; you may add up to 5 additional email addresses.
-* If amount or quantity conditions are left blank, the system treats them as unrestricted (i.e., full monitoring).
+**Delete Task:**\
+Click **Delete**. The system will request confirmation to prevent accidental operations.
 
-We hope this guide helps you successfully use the **Address Monitoring** feature in Trustformer KYT. If you have any questions or suggestions, please feel free to contact our customer support team.
+<figure><img src="../.gitbook/assets/image (115).png" alt=""><figcaption></figcaption></figure>
+
+## 2.4 View Real-Time Monitoring Activity
+
+In the **Address Monitoring** page, users can view all triggered transaction records.
+
+By default, the system displays activity records from all monitoring tasks.
+
+* If accessed from a specific **Task ID** or **Monitored Address**, only the activity for that address will be displayed.
+
+**Activity Information Fields:**
+
+* Transaction Time
+* Triggered Address (clickable to open the Risk Screening module)
+* Transaction Hash (clickable to open the Risk Screening module)
+* Blockchain
+* Asset
+* Transaction Direction (Incoming / Outgoing)
+* Token Amount
+
+**Filtering**
+
+Supports filtering by:
+
+* Time
+* Address
+* Blockchain
+* Asset
+
+<figure><img src="../.gitbook/assets/image (116).png" alt=""><figcaption></figcaption></figure>
+
+## 2.5 Risk Events
+
+A new **Risk Events** view is available for displaying transactions that have triggered risk detection.
+
+Only transactions that meet the following conditions will be displayed:
+
+* The monitored address has **risk monitoring enabled**
+* The transaction has been **identified as risky**
+
+**Displayed information includes:**
+
+* Transaction Time
+* Triggered Address (clickable to open the Risk Screening module)
+* Transaction Hash (clickable to open the Risk Screening module)
+* Blockchain
+* Asset
+* Transaction Direction (Incoming / Outgoing)
+* Token Amount
+* Risk Level
+* Risk Type
+* Risk Tags
+
+**Note:**
+
+Only transactions associated with monitored addresses that have **risk monitoring enabled** and have been **identified as risky** will be displayed.
+
+**Filtering**
+
+Supports filtering by:
+
+* Time
+* Address
+* Blockchain
+* Asset
+
+<figure><img src="../.gitbook/assets/image (117).png" alt=""><figcaption></figcaption></figure>
+
+## 2.6 Notes
+
+* Each user can add **up to 20 monitoring addresses**.
+* Contract addresses are currently **not supported** for monitoring.
+* Email notifications are the default notification method.\
+  Up to **5 additional email addresses** can be added.
+* If the **amount** or **quantity conditions** are left empty, the system will monitor **all transactions without restrictions**.
+* Each user can receive **up to 48 email notifications per day**.
+
+We hope this guide helps you successfully use the **Address Monitoring** feature of **Trustformer KYT**.\
+If you have any questions or suggestions, please feel free to contact our support team.
